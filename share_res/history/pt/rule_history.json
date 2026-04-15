@@ -1,0 +1,59 @@
+{
+    "datapicker": {
+        "title": "Selecionar intervalo de datas",
+        "today": "Hoje",
+        "lastDays": "Últimos 7 dias",
+        "custom": "Personalizado",
+        "startLabel": "Início",
+        "endLabel": "Fim",
+        "confirmText": "Confirmar"
+    },
+    "title": "Histórico de Jogos",
+    "tableTitle": [
+        "Hora",
+        "Transação",
+        "Aposta",
+        "Ganho"
+    ],
+    "totalTitle": "Total",
+    "noDataText": "Sem histórico de jogos",
+    "copy_success": "Cópia bem-sucedida!",
+    "detail_title_compare": "Vermelho e Preto",
+    "detail_title_free": "Giro Grátis",
+    "detail_title_normal": "Giro Normal",
+    "detailTableHead": [
+        "Transação",
+        "Aposta",
+        "Ganho",
+        "Saldo"
+    ],
+    "roundText": "Rodada",
+    "betSizeTitle": "Tamanho da Aposta",
+    "betLevelTitle": "Nível de Aposta",
+    "symbolValueTitle": "Valor do Símbolo",
+    "payoutTitle": "Pagamento",
+    "win_noDataText": "Nenhuma combinação vencedora",
+    "winMulText": "Multiplicador de Vitória",
+    "mulWinText": "Vitória Total",
+    "scatterMulText": "Multiplicador Scatter",
+    "ofAKindText": "tipo",
+    "waysText": "Maneiras",
+    "gamemodeText": {
+        "5": "Comprar Jogo Bônus",
+        "40": "Recompensa de Coleta Wild",
+        "41": "Recompensa de Coleta Scatter"
+    },
+    "freeSpinText": "Giro Grátis",
+    "lineText": "Linha",
+    "bonusDetailTitle": {
+        "200": "Bônus Red Packet"
+    },
+    "detail_title_transaction": "TRANSAÇÃO",
+    "detail_title_date": "DATA",
+    "detail_title_time": "HORA",
+    "detail_title_winscore": "GANHO",
+    "detail_bibeiWinText": "vitória",
+    "detail_bibeiLoseText": "derrota",
+    "detail_bibeiRedtext": "vermelho",
+    "detail_bibeiBlacktext": "preto"
+}

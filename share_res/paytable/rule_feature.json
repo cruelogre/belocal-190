@@ -1,0 +1,21 @@
+{
+    "title_extra_bet": "Extra Bet",
+    "box_title_extra_bet": "EXTRA BETS",
+    "box_extra_desc": "DOUBLE CHANGE TO WN FREE",
+    "box_extra_switch_on": "ON",
+    "box_extra_switch_off": "OFF",
+    "extra_bet_desc": "·Double chance to win \"Free Spins\"",
+    "title_buy_bonus": "BONUSE BUY",
+    "box_title_bonus_buy": "Buy Free Spin",
+    "box_bonus_buy_desc": "·The BONUS BUY ROUND can be instantly triggered from the base game.<br />· Buy it for 100x current total bet.",
+    "box_bonuse_buy_btn": "Buy",
+    "bonus_buy_desc": "·Tap on BUY BONUS button to open the \"BUY BONUS\" menu.<br /><br />·The \"BUY BONUS\" ROUND can be instantly triggered from the base game by buying it for 100x current total bet.<br /><br />·When \"EXTRA BET\" feature is enabled, the \"BUY FREESPINS\" feature is disabled.",
+    "bonus_buy_desc_no": "·Tap on BUY BONUS button to open the \"BUY BONUS\" menu.<br /><br />·The \"BUY BONUS\" ROUND can be instantly triggered from the base game by buying it for 100x current total bet.",
+    "title_wild_bonus": "WILD BONUSE GAME",
+    "wild_info_desc": "·During the base game, \"WILD\" symbols will be collected. Once collection is full, will have a chance to trigger the \"WILD\" bonus game.<br /><br />·Bet changes cause collection progress to change.<br /><br />·\"WILD\" collect feature has 3 types of bonus games:<br /><br />1,Randomly change the symbol of several axes to \"WILD\"<br /><br />2,Randomly change some symbols to \"WILD\"<br /><br />3,Randomly change several kinds of symbols to \"WILD\"",
+    "title_scatter_bonus": "SCATTER BONUSE GAME",
+    "scatter_info_desc": "·During the base game, \"SCATTER\" symbols will be collected. Once collection is full, will have a chance to trigger the \"SCATTER\" bonus game.<br /><br />·Bet changes cause collection progress to change.<br /><br />·\"SCATTER\" collect feature has 2 types of bonus games.<br /><br />1,During the bonus game, random bonus multiplier increases after each win.<br /><br />2,During the bonus game, receive random bonus multiplier each spin.",
+    "title_jackpot_rule": "JACKPOT RULES",
+    "main_jackpot_rule_desc": "Main Jackpots<br />Types: MINI, MINOR, MAJOR, GRAND<br />Rules These four jackpots are unique to this game. If a player hits any of these jackpots,they will win the entire amount of the corresponding jackpot pool.",
+    "special_jackpot_rule_desc": "Special Linked Jackpot<br />Types: SPECIAL JACKPOT<br />Rules: This is a linked jackpot pool. If a player hits the corresponding chromatic material jackpot, they will win a random portion of the jackpot amount."
+}

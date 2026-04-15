@@ -1,0 +1,309 @@
+{
+    "symbol": {
+        "title": "Symbol Payout Values",
+        "desc": [
+            "·Wild symbol substitutes for all symbols except scatter symbol and multiplier symbol."
+        ],
+        "items": [
+            {
+                "id": "0",
+                "desc": ""
+            },
+            {
+                "id": "1",
+                "icon": "9.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 4
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 8
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 16
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "8.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 6
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 12
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 24
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 50
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 8
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 16
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 32
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 80
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 10
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 20
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 40
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 100
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 15
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 30
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 80
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 160
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 20
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 40
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 100
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 200
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "7",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 30
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 60
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 120
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 240
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "8",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 40
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 80
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 160
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 300
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "9",
+                "icon": "1.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 80
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 160
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 300
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 600
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "10",
+                "scale": 2.05,
+                "icon": "wild_1.png",
+                "desc": "Wild symbol"
+            },
+            {
+                "id": "11",
+                "icon": "icon_fuhao_0.png",
+                "desc": "Scatter symbol"
+            }
+        ]
+    },
+    "feature": [
+        {
+            "title": "Gold Symbols",
+            "icon": "tu_1.png",
+            "desc": [
+                "·During any spins, some symbols (excluding wild symbol and scatter symbol) may appear in gold.",
+                "·At every new round after the new symbols have cascaded down, any gold symbol that is involved in a win in the previous round will be transformed into wild symbol."
+            ]
+        },
+        {
+            "title": "Featured Wild",
+            "icon": "tu_2.png",
+            "desc": [
+                "·<img src=\"tu_3.png\"/>can only appear after eliminating the gold symbol.",
+                "·When<img src=\"tu_3.png\"/>appears and eliminates again, the original Golden Symbol position will turn into a<img src=\"tu_4.png\"/>, and a random 2X-50X multiplier will appear.",
+                "·When multiple<img src=\"tu_4.png\"/>appear,the multipliers will accumulate,and the winning amount will be multiplied by the total multiplier."
+            ]
+        },
+        {
+            "title": "Free Spins Feature",
+            "icon": "tu_5.png",
+            "desc": [
+                "·3 scatter symbols appearing anywhere will trigger the free spins feature with 5 free spins. Each additional scatter symbol will trigger 5 more free spins."
+            ]
+        },
+        {
+            "icon": "tu_6.png",
+            "desc": [
+                "·In the free game, if both<img src=\"tu_4.png\"/>and<img src=\"tu_7.png\"/>appear on the reels simultaneously,it will trigger a special feature where the two multipliers will either multiply or add together.",
+                "·Free spins can be retriggered and the maximum number of free game is 50."
+            ]
+        },
+        {
+            "title": "Ways To Win",
+            "icon": "tu_8.png",
+            "desc": [
+                "·Symbols pay anywhere on the screen.",
+                "·The total number of the same symbol on the screen at the end of a spin determines the value of the win."
+            ]
+        }
+    ]
+}

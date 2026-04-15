@@ -1,0 +1,146 @@
+
+h5_bg.png
+size: 1546,1546
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg_00001
+  rotate: false
+  xy: 2, 1245
+  size: 378, 299
+  orig: 406, 327
+  offset: 8, 14
+  index: -1
+bg_00005
+  rotate: false
+  xy: 2, 942
+  size: 378, 301
+  orig: 406, 327
+  offset: 8, 12
+  index: -1
+bg_00009
+  rotate: false
+  xy: 763, 939
+  size: 378, 304
+  orig: 406, 327
+  offset: 8, 10
+  index: -1
+bg_00014
+  rotate: false
+  xy: 2, 632
+  size: 376, 308
+  orig: 406, 327
+  offset: 10, 8
+  index: -1
+bg_00016
+  rotate: false
+  xy: 380, 631
+  size: 374, 308
+  orig: 406, 327
+  offset: 12, 8
+  index: -1
+bg_00018
+  rotate: false
+  xy: 756, 629
+  size: 373, 308
+  orig: 406, 327
+  offset: 13, 8
+  index: -1
+bg_00020
+  rotate: false
+  xy: 1131, 627
+  size: 372, 308
+  orig: 406, 327
+  offset: 14, 8
+  index: -1
+bg_00022
+  rotate: false
+  xy: 2, 321
+  size: 372, 309
+  orig: 406, 327
+  offset: 14, 7
+  index: -1
+bg_00024
+  rotate: false
+  xy: 376, 319
+  size: 375, 310
+  orig: 406, 327
+  offset: 11, 6
+  index: -1
+bg_00027
+  rotate: false
+  xy: 387, 3
+  size: 378, 311
+  orig: 406, 327
+  offset: 8, 5
+  index: -1
+bg_00029
+  rotate: false
+  xy: 1138, 315
+  size: 380, 310
+  orig: 406, 327
+  offset: 6, 6
+  index: -1
+bg_00031
+  rotate: false
+  xy: 767, 2
+  size: 382, 311
+  orig: 406, 327
+  offset: 4, 7
+  index: -1
+bg_00033
+  rotate: false
+  xy: 1151, 2
+  size: 383, 311
+  orig: 406, 327
+  offset: 3, 8
+  index: -1
+bg_00035
+  rotate: false
+  xy: 2, 7
+  size: 383, 310
+  orig: 406, 327
+  offset: 3, 9
+  index: -1
+bg_00037
+  rotate: false
+  xy: 753, 316
+  size: 383, 309
+  orig: 406, 327
+  offset: 3, 10
+  index: -1
+bg_00040
+  rotate: false
+  xy: 1143, 937
+  size: 381, 306
+  orig: 406, 327
+  offset: 5, 10
+  index: -1
+bg_00042
+  rotate: false
+  xy: 382, 941
+  size: 379, 302
+  orig: 406, 327
+  offset: 7, 12
+  index: -1
+bg_00044
+  rotate: false
+  xy: 382, 1245
+  size: 377, 299
+  orig: 406, 327
+  offset: 9, 14
+  index: -1
+bg_00046
+  rotate: false
+  xy: 761, 1245
+  size: 376, 299
+  orig: 406, 327
+  offset: 10, 14
+  index: -1
+bg_00048
+  rotate: false
+  xy: 1139, 1245
+  size: 377, 299
+  orig: 406, 327
+  offset: 9, 14
+  index: -1

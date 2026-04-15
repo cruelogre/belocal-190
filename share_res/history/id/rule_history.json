@@ -1,0 +1,59 @@
+{
+    "datapicker": {
+        "title": "Pilih Rentang Tanggal",
+        "today": "Hari ini",
+        "lastDays": "7 hari terakhir",
+        "custom": "Kustom",
+        "startLabel": "Mulai",
+        "endLabel": "Selesai",
+        "confirmText": "Konfirmasi"
+    },
+    "title": "Riwayat Permainan",
+    "tableTitle": [
+        "Waktu",
+        "Transaksi",
+        "Taruhan",
+        "Menang"
+    ],
+    "totalTitle": "Total",
+    "noDataText": "Tidak ada riwayat permainan",
+    "copy_success": "Berhasil disalin!",
+    "detail_title_compare": "Merah dan Hitam",
+    "detail_title_free": "Putaran Gratis",
+    "detail_title_normal": "Putaran Normal",
+    "detailTableHead": [
+        "Transaksi",
+        "Taruhan",
+        "Menang",
+        "Saldo"
+    ],
+    "roundText": "Putaran",
+    "betSizeTitle": "Ukuran Taruhan",
+    "betLevelTitle": "Level Taruhan",
+    "symbolValueTitle": "Nilai Simbol",
+    "payoutTitle": "Pembayaran",
+    "win_noDataText": "Tidak ada kombinasi kemenangan",
+    "winMulText": "Kelipatan Menang",
+    "mulWinText": "Total Kemenangan",
+    "scatterMulText": "Kelipatan Scatter",
+    "ofAKindText": "Jenis",
+    "waysText": "Cara",
+    "gamemodeText": {
+        "5": "Beli Permainan Bonus",
+        "40": "Hadiah Kumpulkan Wild",
+        "41": "Hadiah Kumpulkan Scatter"
+    },
+    "freeSpinText": "Putaran Gratis",
+    "lineText": "Garis",
+    "bonusDetailTitle": {
+        "200": "Bonus Red Packet"
+    },
+    "detail_title_transaction": "TRANSAKSI",
+    "detail_title_date": "TANGGAL",
+    "detail_title_time": "WAKTU",
+    "detail_title_winscore": "MENANG",
+    "detail_bibeiWinText": "menang",
+    "detail_bibeiLoseText": "kalah",
+    "detail_bibeiRedtext": "Merah",
+    "detail_bibeiBlacktext": "Hitam"
+}

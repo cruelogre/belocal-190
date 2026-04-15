@@ -1,0 +1,21 @@
+{
+    "title_extra_bet": "Ekstra Bahis",
+    "box_title_extra_bet": "Ekstra Bahis",
+    "box_extra_desc": "Ücretsiz dönüş olasılığı iki katına çıkar",
+    "box_extra_switch_on": "Aç",
+    "box_extra_switch_off": "Kapat",
+    "extra_bet_desc": "·\"Ücretsiz Döndürme\" kazanma şansı iki katına çıkar",
+    "title_buy_bonus": "Bonus Satın Al",
+    "box_title_bonus_buy": "Ücretsiz Döndürme Satın Al",
+    "box_bonus_buy_desc": "·Bonus satın alma turu, mevcut toplam bahsin 100 katını ödeyerek temel oyunda anında tetiklenebilir.",
+    "box_bonuse_buy_btn": "Satın Al",
+    "bonus_buy_desc": "·\"Bonus Satın Al\" düğmesine tıklayarak \"Bonus Satın Al\" menüsünü açın。<br /><br />·Temel oyunda mevcut toplam bahsin 100X'i ile \"Bonus Satın Al\" yaparak ücretsiz dönüş turunu hemen tetikleyebilirsiniz。<br /><br />·\"Ekstra Bahis\" özelliği etkinleştirilmişse, \"Ücretsiz Döndürme Satın Al\" özelliği devre dışı bırakılacaktır。",
+    "bonus_buy_desc_no": "·\"Bonus Satın Al\" düğmesine tıklayarak \"Bonus Satın Al\" menüsünü açın。<br /><br />·Temel oyunda mevcut toplam bahsin 100X'i ile \"Bonus Satın Al\" yaparak ücretsiz dönüş turunu hemen tetikleyebilirsiniz。",
+    "title_wild_bonus": "Wild Bonus Oyunu",
+    "wild_info_desc": "·Temel oyun sırasında ortaya çıkan \"WILD\" sembolleri toplanacaktır; toplama tamamlandığında \"WILD\" bonus oyunu olasılıkla tetiklenir。<br /><br />·Bahisi değiştirmek toplama ilerlemesini etkiler。<br /><br />·\"WILD\" toplama mekanizmasının 3 tür bonus oyunu vardır：<br /><br />1、Rastgele birkaç makaradaki semboller \"WILD\" haline gelir。<br /><br />2、Rastgele birkaç sembol \"WILD\" olur。<br /><br />3、Rastgele birkaç farklı sembol \"WILD\" olur。",
+    "title_scatter_bonus": "Scatter Bonus Oyunu",
+    "scatter_info_desc": "·Temel oyun sırasında ortaya çıkan \"SCATTER\" sembolleri toplanacaktır; toplama tamamlandığında \"SCATTER\" bonus oyunu olasılıkla tetiklenir。<br /><br />·Bahisi değiştirmek toplama ilerlemesini etkiler。<br /><br />·\"SCATTER\" toplama mekanizmasının 2 tür bonus oyunu vardır：<br /><br />1、Bonus oyun sırasında kazanılan rastgele ödül çarpanı, her kazançtan sonra artar。<br /><br />2、Bonus oyun sırasında her dönüşte rastgele bir ödül çarpanı kazanılır。",
+    "title_jackpot_rule": "Jackpot Kuralları",
+    "main_jackpot_rule_desc": "Ana Jackpot<br />Türler: MINI、MINOR、MAJOR、GRAND<br />Kurallar: Bu dört jackpot bu oyuna özgüdür. Eğer oyuncu bunlardan herhangi birini vurursa, ilgili jackpot'un tamamını kazanır。",
+    "special_jackpot_rule_desc": "Bağlantılı Jackpot<br />Tür: SPECIAL JACKPOT<br />Kurallar: Bu bir bağlantılı jackpot'tur. Eğer oyuncu ilgili jackpot'u vurursa, jackpot'tan rastgele bir kısmını kazanır。"
+}

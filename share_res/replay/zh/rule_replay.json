@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "暂无回放数据",
+    "tab_type_lastwin": "最新赢分",
+    "tab_type_mytop": "我的最高赢分",
+    "detail_title_date": "日期",
+    "detail_title_time": "时间",
+    "detail_title_betid": "单号",
+    "detail_title_betscore": "投注",
+    "detail_title_winscore": "赢分",
+    "detail_btn_watchreplay": "观看回放",
+    "detail_btn_create_link": "创建链接",
+    "table_title_time": "时间",
+    "table_title_winx": "倍数",
+    "table_title_win": "赢分",
+    "quit_tip1": "您已成功退出游戏",
+    "quit_tip2": "点击下方按钮返回游戏。",
+    "quit_btn_return": "返回游戏",
+    "quit_btn_lobby": "返回大厅"
+}

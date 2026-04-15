@@ -1,0 +1,272 @@
+.besoft-loader {
+  background-color: #000;
+  height: 100vh;
+  margin: auto;
+  position: fixed;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-user-select: none;
+  /* Safari */
+  -moz-user-select: none;
+  /* Firefox */
+  -ms-user-select: none;
+  /* IE10+/Edge */
+  user-select: none;
+  /* Standard syntax */
+}
+
+.besoft-loading {
+  width: 350px;
+  height: 100px;
+  color: #fff;
+  position: relative;
+}
+
+.be-con {
+  height: 72px;
+  display: flex;
+  align-items: center;
+}
+
+.besoft-tips {
+  width: 335px;
+  position: absolute;
+  top: 75px;
+  left: 0;
+  color: #fff;
+  font-size: 18px;
+  line-height: 24px;
+  text-align: right;
+  animation: textSize 1s ease-in-out;
+
+}
+
+.be-text {
+  font-size: 80px;
+  line-height: 70px;
+  font-weight: 800;
+  margin-right: 5px;
+  animation: shrink 0.5s ease-out forwards;
+  display: flex;
+  align-items: center;
+}
+
+.text-img {
+  width: 50px;
+}
+
+.be-text2 {
+  font-size: 80px;
+  line-height: 70px;
+  margin-right: 10px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  animation: shrink 0.7s ease-out forwards;
+}
+
+.text-img2 {
+  width: 42px;
+}
+
+.bs-amt-list {
+  display: flex;
+  /* height:72px; */
+  width: 230px;
+  background: url("./bg.png") no-repeat;
+  padding: 6px 0 6px 10px;
+  animation: bg 1s ease-in-out;
+  position: relative;
+}
+
+.left {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 7px;
+  height: 11px;
+  margin-top: -6px;
+  background: url("./box_zuo.png") no-repeat;
+  background-size: 100%;
+  animation: leftBtn 1.3s linear infinite;
+}
+
+.right {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  width: 7px;
+  height: 11px;
+  margin-top: -6px;
+  background: url("./box_you.png") no-repeat;
+  background-size: 100%;
+  animation: rightBtn 1.3s linear infinite;
+}
+
+.item {
+  width: 48px;
+  height: 60px;
+  margin: 0 5px 0 0;
+  color: #000;
+  overflow: hidden;
+}
+
+ul {
+  position: absolute;
+  width: 100%;
+  height: 60px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+li {
+  width: 50px;
+  height: 60px;
+  line-height: 60px;
+  text-align: center;
+  font-size: 55px;
+
+}
+
+.scroll-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.scroll-content {
+  width: 100%;
+  position: absolute;
+  white-space: nowrap;
+  animation: scroll-up 1.3s linear infinite;
+  animation-direction: reverse;
+
+
+}
+
+.scroll-content1 {
+  animation-delay: 0s;
+}
+
+.scroll-content2 {
+  animation-delay: 0.1s;
+}
+
+.scroll-content3 {
+  animation-delay: 0.2s;
+}
+
+.scroll-content4 {
+  animation-delay: 0.3s;
+}
+
+@keyframes shrink {
+  0% {
+    transform: scale(4);
+  }
+
+  50% {
+    transform: scale(0.85);
+  }
+
+  75% {
+    transform: scale(1.3);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes shrink2 {
+  0% {
+    transform: scale(4);
+  }
+
+  50% {
+    transform: scale(0.85);
+  }
+
+  75% {
+    transform: scale(1.3);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes leftBtn {
+  0% {
+    left: 0;
+  }
+
+  50% {
+    left: 1px;
+  }
+
+  100% {
+    left: 2px
+  }
+}
+
+@keyframes rightBtn {
+  0% {
+    right: 0;
+  }
+
+  50% {
+    right: 1px;
+  }
+
+  100% {
+    right: 2px
+  }
+}
+
+@keyframes bg {
+  from {
+    transform: scale(0);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes textSize {
+  from {
+    transform: scale(0);
+    font-size: 12px;
+  }
+
+  to {
+    transform: scale(1);
+    font-size: 18px;
+  }
+}
+
+@keyframes scroll-up {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-800%);
+  }
+
+  50%,
+  100% {
+    transform: translateY(-800%);
+  }
+}
+
+@media (max-width: 576px) {
+  .besoft-loading {
+    transform: scale(0.6771);
+  }
+}

@@ -1,0 +1,60 @@
+{
+    "datapicker": {
+        "title": "Select Date Range",
+        "today": "Today",
+        "lastDays": "Last 7 days",
+        "custom": "Custom",
+        "startLabel": "Start",
+        "endLabel": "End",
+        "confirmText": "Confirm"
+    },
+    "title": "Game History",
+    "tableTitle": [
+        "Time",
+        "Transaction",
+        "Bet",
+        "Win"
+    ],
+    "totalTitle": "Total",
+    "noDataText": "No Game History",
+    "copy_success": "Copy Successful!",
+    "detail_title_compare": "Red and Black",
+    "detail_title_free": "Free Spin",
+    "detail_title_normal": "Normal Spin",
+    "detailTableHead": [
+        "Transaction",
+        "Bet",
+        "Win",
+        "Balance"
+    ],
+    "roundText": "Round",
+    "betSizeTitle": "Bet Size",
+    "betLevelTitle": "Bet Level",
+    "symbolValueTitle": "Symbol Payout Values",
+    "payoutTitle": "Payout",
+    "win_noDataText": "No Winning Combination",
+    "winMulText": "Win Multiplier",
+    "mulWinText": "Multiplier Win",
+    "scatterMulText": "Scatter Multiplier",
+    "ofAKindText": "of a Kind",
+    "waysText": "Way(s)",
+    "gamemodeText": {
+        "5": "Buy Bonus",
+        "40": "Wild Bonus",
+        "41": "Scatter Bonus"
+    },
+    "freeSpinText": "free spins",
+    "mulValueTitle": "Multiplier",
+    "lineText": "LINE",
+    "bonusDetailTitle": {
+        "200": "Red Packet Bonus"
+    },
+    "detail_title_transaction": "TRANSACTION",
+    "detail_title_date": "DATE",
+    "detail_title_time": "TIME",
+    "detail_title_winscore": "WIN",
+    "detail_bibeiWinText": "win",
+    "detail_bibeiLoseText": "lose",
+    "detail_bibeiRedtext": "Red",
+    "detail_bibeiBlacktext": "Black"
+}

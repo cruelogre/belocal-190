@@ -1,0 +1,255 @@
+{
+    "symbol": {
+        "title": "Symbol Payout Values",
+        "desc": [
+            "·Wild symbol substitutes for all symbols except scatter symbol.",
+            "·Gold framed symbols appears on reels 2, 3 and 4 only."
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "icon1.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 1
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 3
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 6
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "icon2.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 1
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 3
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 6
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "icon3.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 2
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 4
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 10
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "icon4.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 3
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 5
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 12
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "icon5.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 3
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 5
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 12
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "icon6.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "7",
+                "icon": "icon7.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 6
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "8",
+                "icon": "icon8.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 20
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 40
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "9",
+                "icon": "icon9.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 10
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 25
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 50
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "10",
+                "icon": "icon10.png",
+                "desc": "Wild Symbol"
+            },
+            {
+                "id": "11",
+                "icon": "icon11.png",
+                "desc": "Scatter Symbol"
+            }
+        ]
+    },
+    "feature": [
+        {
+            "title": "Gold Framed Symbols",
+            "icon": "desc1.png",
+            "desc": [
+                "·During any spins, some symbols (excluding wild symbol and scatter symbol) in reels 2,3 and/or 4 may appear in gold.",
+                "·At every new round after the new symbols have cascaded down, any gold framed symbol(s) that is involved in a win in the previous round will betransformed into wild symbol(s)."
+            ]
+        },
+        {
+            "title": "Multiplier",
+            "icon": "desc2.png",
+            "desc": [
+                "·At the start of any main game spin, the win multiplier is x1.",
+                "·During any spins, if there are one or more winning symbols on the reels, after wins are paid and the new symbols have cascaded down, the win multiplier will be increased by 1."
+            ]
+        },
+        {
+            "title": "Free Spins Feature",
+            "icon": "desc3.png",
+            "desc": [
+                "·3 scatter symbols appearing anywhere will trigger the free spins feature with 12 free spins.",
+                "·During any free spin, if there are one or more winning symbols on the reels, after wins are paid and the new symbols have cascaded down, the win multiplier will be increased by 1.",
+                "·Free spins can be retriggered."
+            ]
+        },
+        {
+            "title": "1,024 Ways",
+            "desc": [
+                "·Bet ways win if the winning symbols are in succession from the leftmost reel to the right.",
+                "·Total number of winning bet ways for each symbol are calculated by multiplying the number of adjacent winning symbols on each symbols from the leftmost reel to the right.",
+                "·After the payout of every round is made, all winning symbols will explode allowing the symbols above them to cascade down for a new round.",
+                "·Additional winning combination will be tallied in every round until no more winning combination can be tallied."
+            ]
+        }
+    ]
+}

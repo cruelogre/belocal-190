@@ -1,0 +1,20 @@
+
+water_melon.png
+size: 258,135
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+x1
+  rotate: true
+  xy: 0, 0
+  size: 135, 141
+  orig: 135, 141
+  offset: 0, 0
+  index: -1
+x2
+  rotate: false
+  xy: 143, 16
+  size: 115, 119
+  orig: 115, 123
+  offset: 0, 0
+  index: -1

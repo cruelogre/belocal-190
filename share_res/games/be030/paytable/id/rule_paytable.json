@@ -1,0 +1,172 @@
+{
+    "symbol": {
+        "title": "Nilai Bayaran Simbol",
+        "desc": [
+            "·Simbol Wild menggantikan semua simbol kecuali simbol Caishen Beruntung dan Caishen Sukses。",
+            "·Simbol Wild hanya muncul di Fitur Dewa Keberuntungan。"
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 4
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 4
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 20
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 20
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "1.png",
+                "pays": [
+                   
+                ],
+                "desc": "Simbol Wild"
+            }    
+        ]
+    },
+    "feature": [
+        {
+            "title": "Fitur Dewa Keberuntungan",
+            "icon": "<img src=\"tu_1.png\"/>  <img src=\"tu_2.png\"/>  ",
+            "desc": [
+                "·Satu atau lebih simbol Caishen beruntung dan/atau Caishen sukses yang muncul di mana pun di rol 2, 3 dan/atau 4 memicu fitur dewa keberuntungan。",
+                "·Dalam fitur dewa keberuntungan, semua simbol (termasuk simbol Caishen beruntung) pada rol di mana simbol Caishen muncul akan berubah menjadi simbol wild, sementara semua simbol (termasuk simbol Caishen sukses) dari rol 2, 3 dan 4 pada baris di mana simbol Caishen sukses muncul akan berubah menjadi simbol wild。",
+                "·Setelah semua kemenangan dibayarkan, semua simbol wild yang muncul pada masing-masing rol akan ditahan di posisinya masing-masing dan permainan akan memutar ulang sekali。",
+                "·Selama putaran ulang permainan, satu atau lebih simbol Caishen beruntung dan/atau Caishen sukses yang muncul di rol 2, 3 dan/atau 4 akan memicu ulang fitur dewa keberuntungan。"
+               
+            ]
+        },
+        {
+            "title": "Baris Taruhan Yang Menang",
+            "icon": "tu_3.png",
+            "desc": [
+                "·Hanya kemenangan tertinggi untuk setiap baris taruhan yang dibayarkan。",
+                "·Baris taruhan dimenangkan jika simbol-simbol kemenangan berada pada posisi berurutan dari rol paling kiri ke kanan dan dari rol paling kanan ke kiri。"
+            ]
+        } 
+    ]
+}

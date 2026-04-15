@@ -1,0 +1,41 @@
+
+piao_dai.png
+size: 330,68
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a (1)
+  rotate: false
+  xy: 115, 11
+  size: 117, 55
+  orig: 118, 55
+  offset: 1, 0
+  index: -1
+a (2)
+  rotate: true
+  xy: 2, 2
+  size: 64, 111
+  orig: 65, 112
+  offset: 0, 1
+  index: -1
+a (3)
+  rotate: false
+  xy: 234, 24
+  size: 48, 42
+  orig: 48, 42
+  offset: 0, 0
+  index: -1
+a (4)
+  rotate: false
+  xy: 284, 24
+  size: 44, 42
+  orig: 44, 42
+  offset: 0, 0
+  index: -1
+a (5)
+  rotate: true
+  xy: 234, 3
+  size: 19, 51
+  orig: 34, 64
+  offset: 8, 6
+  index: -1

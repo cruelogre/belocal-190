@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "ဒေတာ မရှိ",
+    "tab_type_lastwin": "နောက်ဆုံး အနိုင်ရ",
+    "tab_type_mytop": "ကျွန်ုပ်၏ ထိပ်တန်း အနိုင်များ",
+    "detail_title_date": "ရက်စွဲ",
+    "detail_title_time": "အချိန်",
+    "detail_title_betid": "လောင်းကြေး ID",
+    "detail_title_betscore": "လောင်းကြေး",
+    "detail_title_winscore": "အနိုင်ရ",
+    "detail_btn_watchreplay": "ထပ်မံ အကြည့်ပြုလုပ်ပါ",
+    "detail_btn_create_link": "လင့်ခ်ဖန်တီးပါ",
+    "table_title_time": "အချိန်",
+    "table_title_winx": "မြှောက်ကိန်း",
+    "table_title_win": "အနိုင်ရ",
+    "quit_tip1": "သင်သည်ဂိမ်းမှအောင်မြင်စွာထွက်ခွာပြီးပါပြီ",
+    "quit_tip2": "ဂိမ်းသို့ပြန်သွားရန်အောက်ပါခလုတ်ကိုနှိပ်ပါ။",
+    "quit_btn_return": "ဂိမ်းသို့ပြန်သွားမည်",
+    "quit_btn_lobby": "လော့ဘီသို့ပြန်သွားမည်"
+}

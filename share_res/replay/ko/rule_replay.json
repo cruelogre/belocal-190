@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "데이터 없음",
+    "tab_type_lastwin": "최근 승리",
+    "tab_type_mytop": "내 최고 승리",
+    "detail_title_date": "날짜",
+    "detail_title_time": "시간",
+    "detail_title_betid": "베팅 ID",
+    "detail_title_betscore": "베팅",
+    "detail_title_winscore": "승리",
+    "detail_btn_watchreplay": "리플레이 보기",
+    "detail_btn_create_link": "링크 생성",
+    "table_title_time": "시간",
+    "table_title_winx": "배수",
+    "table_title_win": "승리",
+    "quit_tip1": "게임을 성공적으로 종료했습니다",
+    "quit_tip2": "아래 버튼을 눌러 게임으로 돌아가세요.",
+    "quit_btn_return": "게임으로 돌아가기",
+    "quit_btn_lobby": "로비로 돌아가기"
+}

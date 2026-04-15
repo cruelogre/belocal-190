@@ -1,0 +1,20 @@
+
+down.png
+size: 687,197
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1 (1)
+  rotate: false
+  xy: 2, 39
+  size: 619, 156
+  orig: 619, 156
+  offset: 0, 0
+  index: -1
+1 (2)
+  rotate: false
+  xy: 2, 2
+  size: 683, 35
+  orig: 683, 35
+  offset: 0, 0
+  index: -1

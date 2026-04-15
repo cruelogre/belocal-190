@@ -1,0 +1,138 @@
+[
+    {
+        "icon": "spin.png",
+        "title": "Nút vòng quay",
+        "items": [
+            "·Chạm để bắt đầu quay ở Cưoc Co sở, Lượng phỉnh cưoc va Muc Cuoc hien tại.",
+            "·Chạm vao nut hoac khu vực tro choi trong một vòng quay để dừng guồng quay.",
+            "·Nhấn phím <Phím cách> để bắt đau quay ở mức Cưoc Chinh, Luong chip cuoc va Muc cuoc hien tại. (chỉ khả dụng cho phiên bản máy tính)",
+            "·Nhấn và Giữ phím <Phím cách> sẽ tiep tục vòng quay cho đến khi buông phím ra. (chỉ khả dụng cho phiên bản máy tính)"
+        ]
+    },
+    {
+        "icon": "stop.png",
+        "title": "Dừng",
+        "items": [
+            "·Cham để dung Quay tự đong. So tren nut hiển thị so vong quay con lai cho Quay tự động."
+        ]
+    },
+    {
+        "icon": "shaft_operation.png",
+        "title": "Vận hành cuộn",
+        "items": [
+            "·Nhấp vao bat kỳ truc quay nao đe kích hoạt xoay một truc.",
+            "·Chạm va giu bat kỳ bieu tưong nao tren guong để xem thong tin thanh toan của no."
+        ]
+    },
+    {
+        "icon": "paytable_shortcuts.png",
+        "title": "Phím tắt bang thanh toán",
+        "items": [
+            "·Nhap vao trình đon thả xuong đe bat len cửa sổ phím tắt bảng thanh toán."
+        ]
+    },
+    {
+        "icon": "minus.png",
+        "title": "Trừ",
+        "items": [
+            "·Chạm đe giam Tien Cưoc."
+        ]
+    },
+    {
+        "icon": "plus.png",
+        "title": "Cộng",
+        "items": [
+            "·Chạm đe tang Tien Cưoc."
+        ]
+    },
+    {
+        "icon": "spin_options.png",
+        "title": "Tùy chọn Quay",
+        "items": [
+            "·Chạm để bat hoac tắt Quay Nhanh se giam thời gian các guồng quay trong ván chơi chính.",
+            "·Tính nang Quay tự động se tự động chơi theo số vòng quay đã chọn.",
+            "·Chạm cac gia trị để chọn số Vòng quay Tự động."
+        ]
+    },
+    {
+        "icon": "bet_options.png",
+        "title": "Tùy chon Cược",
+        "items": [
+            "·Kích cỡ cược: Cuon để chọn Lượng chip cược.",
+            "·Mức cược: Cuon đe chọn Mức cược.",
+            "·Số tiền cưoc: Cuon đe chon Số tien cược.",
+            "·Cược tối đa: Chạm để đặt Lượng chip cược và Mức cược ở giá trị tối đa."
+        ]
+    },
+    {
+        "icon": "buy_bonus.png",
+        "title": "Mua Bonus",
+        "items": [
+            "·Nhan vao nut 'Mua Bonus' đe mo menu \"Mua Bonus\"",
+            "·Vong \"Mua Bonus\" co the đuoc kích hoat ngay lập tức từ trò chơi cơ bản bằng cách mua nó với 100 lần tổng cược hiện tại",
+            "·Khi tính nang \"Cưoc them\" đưoc kích hoạt, tính năng 'Mua Quay miễn phí' bị vo hiệu hóa"
+        ],
+        "items2": [
+            "·Nhan vao nut 'Mua Bonus' đe mo menu \"Mua Bonus\"",
+            "·Vong \"Mua Bonus\" co the đuoc kích hoat ngay lập tức từ trò chơi cơ bản bằng cách mua nó với 100 lần tổng cược hiện tại"
+        ]
+    },
+    {
+        "icon": "balance.png",
+        "title": "Số dư",
+        "items": [
+            "·Chạm để hiển thị số dư các ví hiện có."
+        ]
+    },
+    {
+        "icon": "bet_amount.png",
+        "title": "Số tiền cược",
+        "items": [
+            "·Chạm đe hien thị cac Tuy chon Cưoc."
+        ]
+    },
+    {
+        "icon": "win_amount.png",
+        "title": "Thắng",
+        "items": [
+            "Chạm để hiển thị Lịch sử Chơi."
+        ]
+    },
+    {
+        "icon": "menu.png",
+        "title": "Nhiều cai đặt hơn",
+        "items": [
+            "·Chạm để truy cập các cài đặt bổ sung."
+        ]
+    },
+    {
+        "icon": "history.png",
+        "title": "Lịch sử trò chơi",
+        "items": [
+            "·Hiển thị thong tin cac van choi đa từng choi trược đó.",
+            "·Cuộn xuống cuối để tải thêm dữ liệu.",
+            "·Chạm vào<img src=\"share_res/paytable/history_2.png\"/>đé chọn ngày của cac van choi hiển thị trong Lịch sử."
+        ]
+    },
+    {
+        "icon": "rules.png",
+        "title": "Luật chơi",
+        "items": [
+            "·Hien thị bang thanh toan, cac nut chuc nang và cách chơi đặc biệt."
+        ]
+    },
+    {
+        "icon": "sound.png",
+        "title": "Âm thanh",
+        "items": [
+            "·Chạm để BAT hoac TAT am thanh."
+        ]
+    },
+    {
+        "icon": "return.png",
+        "title": "Thoát",
+        "items": [
+            "·Bấm để thoát khỏi trò chơi"
+        ]
+    }
+]

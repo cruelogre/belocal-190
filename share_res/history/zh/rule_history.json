@@ -1,0 +1,60 @@
+{
+    "datapicker": {
+        "title": "选择时间范围",
+        "today": "今日",
+        "lastDays": "最近7日",
+        "custom": "自定义",
+        "startLabel": "开始",
+        "endLabel": "结束",
+        "confirmText": "确定"
+    },
+    "title": "历史记录",
+    "tableTitle": [
+        "时间",
+        "交易单号",
+        "投注",
+        "赢分"
+    ],
+    "totalTitle": "全部",
+    "noDataText": "没有历史记录",
+    "copy_success": "复制成功!",
+    "detail_title_compare": "红色和黑色",
+    "detail_title_free": "免费旋转",
+    "detail_title_normal": "普通旋转",
+    "detailTableHead": [
+        "交易单号",
+        "投注",
+        "赢分",
+        "余额"
+    ],
+    "roundText": "回合",
+    "betSizeTitle": "投注大小",
+    "betLevelTitle": "投注倍数",
+    "symbolValueTitle": "中奖符号赔率",
+    "payoutTitle": "中奖组合",
+    "win_noDataText": "没有中奖组合",
+    "winMulText": "中奖倍数",
+    "mulWinText": "总中奖",
+    "scatterMulText": "夺宝倍数",
+    "ofAKindText": "连线",
+    "waysText": "中奖路",
+    "gamemodeText": {
+        "5": "购买奖金游戏",
+        "40": "百搭收集奖励",
+        "41": "夺宝收集奖励"
+    },
+    "freeSpinText": "免费旋转",
+    "mulValueTitle": "倍数",
+    "lineText": "线",
+    "bonusDetailTitle": {
+        "200": "红包活动奖励"
+    },
+    "detail_title_transaction": "交易单号",
+    "detail_title_date": "日期",
+    "detail_title_time": "时间",
+    "detail_title_winscore": "赢分",
+    "detail_bibeiWinText": "胜利",
+    "detail_bibeiLoseText": "失败",
+    "detail_bibeiRedtext": "红色",
+    "detail_bibeiBlacktext": "黑色"
+}

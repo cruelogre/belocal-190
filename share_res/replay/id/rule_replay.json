@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "Tidak Ada Data",
+    "tab_type_lastwin": "KEMENANGAN TERBARU",
+    "tab_type_mytop": "KEMENANGAN TERBAIK SAYA",
+    "detail_title_date": "TANGGAL",
+    "detail_title_time": "WAKTU",
+    "detail_title_betid": "ID TARUHAN",
+    "detail_title_betscore": "TARUHAN",
+    "detail_title_winscore": "MENANG",
+    "detail_btn_watchreplay": "TONTON ULANG",
+    "detail_btn_create_link": "BUAT TAUTAN",
+    "table_title_time": "Waktu",
+    "table_title_winx": "Pengali",
+    "table_title_win": "Menang",
+    "quit_tip1": "Anda telah berhasil keluar dari permainan",
+    "quit_tip2": "Tekan tombol di bawah untuk kembali ke permainan.",
+    "quit_btn_return": "Kembali ke Permainan",
+    "quit_btn_lobby": "Kembali ke Lobi"
+}

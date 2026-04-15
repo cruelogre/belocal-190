@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "Sem Dados",
+    "tab_type_lastwin": "VITÓRIAS RECENTES",
+    "tab_type_mytop": "MINHAS MAIORES VITÓRIAS",
+    "detail_title_date": "DATA",
+    "detail_title_time": "HORA",
+    "detail_title_betid": "ID DA APOSTA",
+    "detail_title_betscore": "APOSTA",
+    "detail_title_winscore": "GANHO",
+    "detail_btn_watchreplay": "ASSISTIR NOVAMENTE",
+    "detail_btn_create_link": "CRIAR LINK",
+    "table_title_time": "Hora",
+    "table_title_winx": "Multiplicador",
+    "table_title_win": "Ganho",
+    "quit_tip1": "Você saiu do jogo com sucesso",
+    "quit_tip2": "Pressione o botão abaixo para retornar ao jogo.",
+    "quit_btn_return": "Retornar ao Jogo",
+    "quit_btn_lobby": "Voltar ao Lobby"
+}

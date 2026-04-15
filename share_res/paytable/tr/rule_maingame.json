@@ -1,0 +1,138 @@
+[
+    {
+        "icon": "spin.png",
+        "title": "Spin Düğmesi",
+        "items": [
+            "·Tıklayınca mevcut temel bahis, bahis büyüklüğü ve bahis çarpanında oyun başlar.",
+            "·Dönüş sırasında düğmeye veya oyun alanına tıklayarak mevcut dönüşü hemen durdurabilirsiniz.",
+            "·Boşluk tuşuna basarak mevcut ödeme hattı sayısı, bahis büyüklüğü ve bahis çarpanıyla döndürebilirsiniz. (Sadece PC sürümü)",
+            "·<Boşluk> tuşunu basılı tutmak, tuşu bıraktığınızda durana kadar dönüşleri sürdürecektir. (Sadece PC sürümü)"
+        ]
+    },
+    {
+        "icon": "stop.png",
+        "title": "Durdurma Düğmesi",
+        "items": [
+            "·Düğmeye tıklayarak dönüşü durdurur. Otomatik oyun modunda kalan dönüş sayısı düğmede gösterilir."
+        ]
+    },
+    {
+        "icon": "shaft_operation.png",
+        "title": "Makaralar İşlemi",
+        "items": [
+            "·Herhangi bir makaraya tıklayarak tek makara dönüşünü tetikleyebilirsiniz.",
+            "·Makaradaki herhangi bir sembole uzun basarak o sembolün ödeme bilgilerini görüntüleyebilirsiniz."
+        ]
+    },
+    {
+        "icon": "paytable_shortcuts.png",
+        "title": "Ödeme Tablosu Kısayolu",
+        "items": [
+            "·Açılır menüye tıklayarak ödeme tablosu kısayol penceresini açın."
+        ]
+    },
+    {
+        "icon": "minus.png",
+        "title": "Bahis Azalt",
+        "items": [
+            "·Tıklayarak bahis miktarını azaltın."
+        ]
+    },
+    {
+        "icon": "plus.png",
+        "title": "Bahis Artır",
+        "items": [
+            "·Tıklayarak bahis miktarını artırın."
+        ]
+    },
+    {
+        "icon": "spin_options.png",
+        "title": "Dönüş Ayarları",
+        "items": [
+            "·Dönüş hızı normal veya hızlı olarak ayarlanabilir (ana oyun makaralarının dönüş süresi azalır).",
+            "·Otomatik döndürme seçilen sayıda otomatik olarak oynatılabilir.",
+            "·Tur sayısı: Otomatik oyun için seçilen tur sayısına tıklayın."
+        ]
+    },
+    {
+        "icon": "bet_options.png",
+        "title": "Bahis Ayarları",
+        "items": [
+            "·Bahis büyüklüğü: Bahis büyüklüğünü seçmek için sürükleyin.",
+            "·Bahis çarpanı: Bahis çarpanını seçmek için sürükleyin.",
+            "·Toplam bahis: Bahis tutarını seçmek için sürükleyin.",
+            "·Maksimum bahis düğmesi: Bahis tutarını maksimum değere ayarlamak için tıklayın."
+        ]
+    },
+    {
+        "icon": "buy_bonus.png",
+        "title": "Bonus Satın Al",
+        "items": [
+            "·\"Bonus Satın Al\" düğmesine tıklayarak \"Bonus Satın Al\" menüsünü açın.",
+            "·Temel oyunda mevcut toplam bahisinizin 100X'i ile \"Bonus Satın Al\" yaparak ücretsiz dönüş turunu hemen tetikleyebilirsiniz.",
+            "·\"Ekstra Bahis\" özelliği etkinleştirilmişse, \"Ücretsiz Döndürme Satın Al\" özelliği devre dışı bırakılır."
+        ],
+        "items2": [
+            "·\"Bonus Satın Al\" düğmesine tıklayarak \"Bonus Satın Al\" menüsünü açın.",
+            "·Temel oyunda mevcut toplam bahisinizin 100X'i ile \"Bonus Satın Al\" yaparak ücretsiz dönüş turunu hemen tetikleyebilirsiniz."
+        ]
+    },
+    {
+        "icon": "balance.png",
+        "title": "Bakiye",
+        "items": [
+            "·Tıklayarak kullanılabilir bakiyenizi görüntüleyin."
+        ]
+    },
+    {
+        "icon": "bet_amount.png",
+        "title": "Bahis Tutarı",
+        "items": [
+            "·Tıklayarak bahis seçeneklerini gösterin."
+        ]
+    },
+    {
+        "icon": "win_amount.png",
+        "title": "Kazanç Miktarı",
+        "items": [
+            "·Tıklayarak oyun geçmişini gösterin."
+        ]
+    },
+    {
+        "icon": "menu.png",
+        "title": "Diğer Ayarlar",
+        "items": [
+            "·Tıklayarak diğer ayarlara erişin."
+        ]
+    },
+    {
+        "icon": "history.png",
+        "title": "Oyun Geçmişi",
+        "items": [
+            "·Daha önce oynanan oyunların ayrıntılarını gösterir。",
+            "·Daha fazla kayıt yüklemek için sayfanın altına kaydırın。",
+            "·Tarih aralığını seçmek ve ilgili geçmişi göstermek için <img src=\"share_res/paytable/history_2.png\"/> öğesine tıklayın。"
+        ]
+    },
+    {
+        "icon": "rules.png",
+        "title": "Oyun Kuralları",
+        "items": [
+            "·Ödeme tablosunu, düğme işlevlerini ve özellikli oyunları gösterir。"
+        ]
+    },
+    {
+        "icon": "sound.png",
+        "title": "Ses",
+        "items": [
+            "·Tıklayarak oyun sesini açın veya kapatın"
+        ]
+    },
+    {
+        "icon": "return.png",
+        "title": "Çıkış",
+        "items": [
+            "·Tıklayarak oyundan çıkın."
+        ]
+    }
+]

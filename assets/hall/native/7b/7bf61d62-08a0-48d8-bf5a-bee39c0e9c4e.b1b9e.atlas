@@ -1,0 +1,41 @@
+
+fish_roombtn_bg.png
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+BG1/BG_Water_Light
+  rotate: false
+  xy: 1, 390
+  size: 320, 113
+  orig: 320, 115
+  offset: 0, 0
+  index: -1
+BG1/BG_Sky_B
+  rotate: false
+  xy: 1, 221
+  size: 320, 167
+  orig: 320, 170
+  offset: 0, 3
+  index: -1
+BG1/BG_Sky_W
+  rotate: false
+  xy: 1283, 1
+  size: 475, 428
+  orig: 475, 428
+  offset: 0, 0
+  index: -1
+BG1/BG_Bubble
+  rotate: false
+  xy: 1760, 1
+  size: 215, 217
+  orig: 215, 217
+  offset: 0, 0
+  index: -1
+BG/BG_Water
+  rotate: false
+  xy: 1, 1
+  size: 1280, 218
+  orig: 1280, 218
+  offset: 0, 0
+  index: -1

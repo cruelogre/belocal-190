@@ -1,0 +1,27 @@
+
+button_gun.png
+size: 165,48
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+gun1
+  rotate: false
+  xy: 117, 0
+  size: 48, 48
+  orig: 48, 48
+  offset: 0, 0
+  index: -1
+gun2
+  rotate: true
+  xy: 0, 34
+  size: 14, 115
+  orig: 14, 115
+  offset: 0, 0
+  index: -1
+gun3
+  rotate: true
+  xy: 0, 18
+  size: 14, 115
+  orig: 14, 115
+  offset: 0, 0
+  index: -1

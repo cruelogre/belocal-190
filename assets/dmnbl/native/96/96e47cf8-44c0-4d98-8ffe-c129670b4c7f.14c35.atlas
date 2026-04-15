@@ -1,0 +1,257 @@
+
+free_out.png
+size: 2038,1932
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+g1
+  rotate: true
+  xy: 900, 2
+  size: 602, 700
+  orig: 602, 700
+  offset: 0, 0
+  index: -1
+g5
+  rotate: true
+  xy: 2, 111
+  size: 600, 896
+  orig: 600, 896
+  offset: 0, 0
+  index: -1
+jba/jba_00000
+  rotate: true
+  xy: 1604, 892
+  size: 269, 336
+  orig: 298, 348
+  offset: 2, 12
+  index: -1
+jba/jba_00001
+  rotate: true
+  xy: 2, 735
+  size: 271, 330
+  orig: 298, 348
+  offset: 2, 13
+  index: -1
+jba/jba_00002
+  rotate: true
+  xy: 643, 713
+  size: 271, 337
+  orig: 298, 348
+  offset: 5, 4
+  index: -1
+jba/jba_00003
+  rotate: true
+  xy: 982, 977
+  size: 264, 309
+  orig: 298, 348
+  offset: 16, 23
+  index: -1
+jba/jba_00004
+  rotate: true
+  xy: 1675, 1709
+  size: 221, 306
+  orig: 298, 348
+  offset: 63, 4
+  index: -1
+jba/jba_00005
+  rotate: true
+  xy: 1253, 1482
+  size: 230, 268
+  orig: 298, 348
+  offset: 60, 22
+  index: -1
+jba/jba_00006
+  rotate: true
+  xy: 97, 1753
+  size: 177, 344
+  orig: 298, 348
+  offset: 113, 4
+  index: -1
+jba/jba_00007
+  rotate: true
+  xy: 637, 1251
+  size: 236, 322
+  orig: 298, 348
+  offset: 54, 23
+  index: -1
+jba/jba_00008
+  rotate: true
+  xy: 1302, 1236
+  size: 239, 311
+  orig: 298, 348
+  offset: 50, 26
+  index: -1
+jba/jba_00009
+  rotate: true
+  xy: 961, 1243
+  size: 237, 339
+  orig: 298, 348
+  offset: 47, 9
+  index: -1
+jba/jba_00010
+  rotate: true
+  xy: 907, 1489
+  size: 228, 344
+  orig: 298, 348
+  offset: 44, 4
+  index: -1
+jba/jba_00011
+  rotate: true
+  xy: 2, 1527
+  size: 224, 298
+  orig: 298, 348
+  offset: 43, 50
+  index: -1
+jba/jba_00012
+  rotate: true
+  xy: 443, 1736
+  size: 194, 329
+  orig: 298, 348
+  offset: 34, 12
+  index: -1
+jba/jba_00013
+  rotate: true
+  xy: 774, 1722
+  size: 208, 318
+  orig: 298, 348
+  offset: 32, 27
+  index: -1
+jba/jba_00014
+  rotate: true
+  xy: 561, 1494
+  size: 226, 344
+  orig: 298, 348
+  offset: 20, 4
+  index: -1
+jba/jba_00015
+  rotate: true
+  xy: 296, 1259
+  size: 233, 339
+  orig: 298, 348
+  offset: 17, 9
+  index: -1
+jba/jba_00016
+  rotate: true
+  xy: 2, 1282
+  size: 243, 292
+  orig: 298, 348
+  offset: 13, 44
+  index: -1
+jba/jba_00017
+  rotate: true
+  xy: 346, 999
+  size: 250, 298
+  orig: 298, 348
+  offset: 9, 12
+  index: -1
+jba/jba_00018
+  rotate: true
+  xy: 646, 986
+  size: 255, 334
+  orig: 298, 348
+  offset: 7, 10
+  index: -1
+jba/jba_00019
+  rotate: true
+  xy: 1293, 970
+  size: 264, 309
+  orig: 298, 348
+  offset: 5, 30
+  index: -1
+jba/jba_00020
+  rotate: true
+  xy: 982, 699
+  size: 269, 343
+  orig: 298, 348
+  offset: 3, 5
+  index: -1
+jba/jba_00021
+  rotate: true
+  xy: 334, 723
+  size: 274, 307
+  orig: 298, 348
+  offset: 2, 41
+  index: -1
+jba/jba_00022
+  rotate: true
+  xy: 1601, 606
+  size: 284, 335
+  orig: 298, 348
+  offset: 2, 13
+  index: -1
+jba/jba_00023
+  rotate: false
+  xy: 1327, 624
+  size: 272, 344
+  orig: 298, 348
+  offset: 16, 4
+  index: -1
+jba/jba_00024
+  rotate: true
+  xy: 2, 1008
+  size: 249, 342
+  orig: 298, 348
+  offset: 32, 6
+  index: -1
+jba/jba_00025
+  rotate: true
+  xy: 1615, 1163
+  size: 244, 322
+  orig: 298, 348
+  offset: 28, 7
+  index: -1
+jba/jba_00026
+  rotate: true
+  xy: 1523, 1477
+  size: 230, 280
+  orig: 298, 348
+  offset: 25, 68
+  index: -1
+jba/jba_00027
+  rotate: false
+  xy: 1805, 1409
+  size: 231, 298
+  orig: 298, 348
+  offset: 24, 26
+  index: -1
+jba/jba_00028
+  rotate: true
+  xy: 302, 1510
+  size: 224, 257
+  orig: 298, 348
+  offset: 31, 35
+  index: -1
+jba/jba_00029
+  rotate: true
+  xy: 1384, 1714
+  size: 216, 289
+  orig: 298, 348
+  offset: 31, 57
+  index: -1
+jba/jba_00030
+  rotate: true
+  xy: 1094, 1719
+  size: 211, 288
+  orig: 298, 348
+  offset: 31, 60
+  index: -1
+xx
+  rotate: true
+  xy: 2, 1838
+  size: 92, 93
+  orig: 102, 102
+  offset: 7, 5
+  index: -1
+
+free_out2.png
+size: 754,908
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+g6
+  rotate: false
+  xy: 2, 2
+  size: 750, 904
+  orig: 750, 904
+  offset: 0, 0
+  index: -1

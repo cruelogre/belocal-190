@@ -1,0 +1,59 @@
+{
+    "datapicker": {
+        "title": "तिथि सीमा चुनें",
+        "today": "आज",
+        "lastDays": "पिछले 7 दिन",
+        "custom": "कस्टम",
+        "startLabel": "शुरू",
+        "endLabel": "समाप्त",
+        "confirmText": "पुष्टि करें"
+    },
+    "title": "गेम इतिहास",
+    "tableTitle": [
+        "समय",
+        "लेन-देन",
+        "शर्त",
+        "जीत"
+    ],
+    "totalTitle": "कुल",
+    "noDataText": "कोई गेम इतिहास नहीं",
+    "copy_success": "कॉपी सफल!",
+    "detail_title_compare": "लाल और काला",
+    "detail_title_free": "फ्री स्पिन",
+    "detail_title_normal": "साधारण स्पिन",
+    "detailTableHead": [
+        "लेन-देन",
+        "शर्त",
+        "जीत",
+        "शेष"
+    ],
+    "roundText": "राउंड",
+    "betSizeTitle": "शर्त आकार",
+    "betLevelTitle": "शर्त स्तर",
+    "symbolValueTitle": "प्रतीक मान",
+    "payoutTitle": "विजय संयोजन",
+    "win_noDataText": "कोई विंन संयोजन नहीं",
+    "winMulText": "विजय गुणक",
+    "mulWinText": "कुल जीत",
+    "scatterMulText": "स्कैटर गुणक",
+    "ofAKindText": "प्रकार",
+    "waysText": "तरीके",
+    "gamemodeText": {
+        "5": "बोनस गेम खरीदें",
+        "40": "वाइल्ड संग्रह इनाम",
+        "41": "स्कैटर संग्रह इनाम"
+    },
+    "freeSpinText": "फ्री स्पिन",
+    "lineText": "लाइन",
+    "bonusDetailTitle": {
+        "200": "बोनस रेड पैकेट"
+    },
+    "detail_title_transaction": "लेन-देन",
+    "detail_title_date": "तारीख",
+    "detail_title_time": "समय",
+    "detail_title_winscore": "जीत",
+    "detail_bibeiWinText": "जीत",
+    "detail_bibeiLoseText": "हार",
+    "detail_bibeiRedtext": "लाल",
+    "detail_bibeiBlacktext": "काला"
+}

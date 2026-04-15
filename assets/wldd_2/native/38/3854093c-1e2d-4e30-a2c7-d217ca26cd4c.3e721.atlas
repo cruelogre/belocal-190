@@ -1,0 +1,181 @@
+
+free_bg.png
+size: 1895,1250
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+txa/txa_00000
+  rotate: true
+  xy: 2, 834
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00002
+  rotate: true
+  xy: 2, 418
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00004
+  rotate: true
+  xy: 2, 2
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00006
+  rotate: true
+  xy: 213, 834
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00008
+  rotate: true
+  xy: 213, 418
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00010
+  rotate: true
+  xy: 213, 2
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00012
+  rotate: true
+  xy: 424, 834
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00014
+  rotate: true
+  xy: 424, 418
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00016
+  rotate: true
+  xy: 424, 2
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00018
+  rotate: true
+  xy: 635, 834
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00020
+  rotate: true
+  xy: 635, 418
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00022
+  rotate: true
+  xy: 635, 2
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00024
+  rotate: false
+  xy: 846, 1039
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00026
+  rotate: false
+  xy: 1262, 1039
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00028
+  rotate: true
+  xy: 1678, 834
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00030
+  rotate: false
+  xy: 846, 828
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00032
+  rotate: false
+  xy: 1262, 828
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00034
+  rotate: true
+  xy: 1678, 418
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00036
+  rotate: true
+  xy: 846, 2
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00038
+  rotate: false
+  xy: 846, 617
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00040
+  rotate: false
+  xy: 1262, 617
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00042
+  rotate: false
+  xy: 1057, 406
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00044
+  rotate: true
+  xy: 1473, 2
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00046
+  rotate: true
+  xy: 1684, 2
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1
+txa/txa_00048
+  rotate: false
+  xy: 1057, 195
+  size: 414, 209
+  orig: 427, 252
+  offset: 5, 21
+  index: -1

@@ -1,0 +1,21 @@
+{
+    "title_extra_bet": "额外投注",
+    "box_title_extra_bet": "额外投注",
+    "box_extra_desc": "获得免费概率加倍",
+    "box_extra_switch_on": "开",
+    "box_extra_switch_off": "关",
+    "extra_bet_desc": "·双倍机会赢得“免费旋转”",
+    "title_buy_bonus": "购买奖励",
+    "box_title_bonus_buy": "购买免费",
+    "box_bonus_buy_desc": "·奖金购买回合可以通过以当前总赌注的100倍购买基础游戏立即触发。",
+    "box_bonuse_buy_btn": "购买",
+    "bonus_buy_desc": "·点击”购买奖励”按钮打开”购买奖励”菜单。<br /><br />·在基本游戏中以100X当前总赌注进行“购买奖励”即可马上触发免费旋转回合。<br /><br />·如果启用了“额外投注”功能,“购买免费旋转”功能会被禁用。",
+    "bonus_buy_desc_no": "·点击”购买奖励”按钮打开”购买奖励”菜单。<br /><br />·在基本游戏中以100X当前总赌注进行“购买奖励”即可马上触发免费旋转回合。",
+    "title_wild_bonus": "Wild 奖金游戏",
+    "wild_info_desc": "·基本游戏期间将收集出现的“WILD”符号,收集满后概率触发“WILD”奖励游戏。<br /><br />·修改投注会改变收集进度。<br /><br />·“WILD”收集玩法有3种奖励游戏:<br /><br />1,随机把几个转轴的符号变成“WILD”<br /><br />2,随机把几个符号变成“WILD”<br /><br />3,随机把几种符号变成“WILD”",
+    "title_scatter_bonus": "Scatter 奖金游戏",
+    "scatter_info_desc": "·基本游戏期间将收集出现的“SCATTER”符号,收集满后概率触发“SCATTER”奖励游戏。<br /><br />·修改投注会改变收集进度。<br /><br />·\"SCATTER\"收集玩法有2种奖励游戏。<br /><br />1,奖励游戏期间获得随机奖金倍数,每次中奖后奖金倍数递增。<br /><br />2,奖励游戏期间每次旋转获得随机奖金倍数。",
+    "title_jackpot_rule": "奖池规则",
+    "main_jackpot_rule_desc": "主要奖池<br />类型:MINI、MINOR、MAJOR、GRAND<br />规则:这四个奖池是本游戏独有的。如果玩家命中其中任意一个奖池,将赢得对应奖池的全部金额。",
+    "special_jackpot_rule_desc": "联动奖池<br />类型:SPECIAL JACKPOT<br />规则:这是一个联动奖池。如果玩家命中对应的奖池,将赢得奖池中的随机一部分金额。"
+}

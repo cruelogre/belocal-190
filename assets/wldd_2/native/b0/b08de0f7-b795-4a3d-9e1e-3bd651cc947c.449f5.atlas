@@ -1,0 +1,20 @@
+
+free_bg1.png
+size: 435,207
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+MG_Background/public_glow
+  rotate: false
+  xy: 417, 189
+  size: 16, 16
+  orig: 16, 16
+  offset: 0, 0
+  index: -1
+MG_Background/public_lamp
+  rotate: true
+  xy: 2, 2
+  size: 203, 413
+  orig: 203, 434
+  offset: 0, 21
+  index: -1

@@ -1,0 +1,21 @@
+{
+    "title_extra_bet": "Taruhan Ekstra",
+    "box_title_extra_bet": "Taruhan Ekstra",
+    "box_extra_desc": "Peluang ganda untuk menang Putaran Gratis",
+    "box_extra_switch_on": "AKTIF",
+    "box_extra_switch_off": "NON AKTIF",
+    "extra_bet_desc": "·Peluang ganda untuk menang \"Putaran Gratis\"",
+    "title_buy_bonus": "Beli Bonus",
+    "box_title_bonus_buy": "Beli Putaran Gratis",
+    "box_bonus_buy_desc": "·Putaran Beli Bonus dapat segera dipicu dari permainan dasar dengan membelinya seharga 100 kali lipat total taruhan saat ini",
+    "box_bonuse_buy_btn": "Beli",
+    "bonus_buy_desc": "·Ketuk tombol \"Beli Bonus\" untuk membuka menu \"Beli Bonus\"<br /><br />·Putaran \"Beli Bonus\" dapat segera dipicu dari permainan dasar dengan membelinya seharga 100 kali lipat total taruhan saat ini<br /><br />·Ketika fitur \"Taruhan Ekstra\" diaktifkan, fitur \"Beli Putaran Gratis\" dinonaktifkan",
+    "bonus_buy_desc_no": "·Ketuk tombol \"Beli Bonus\" untuk membuka menu \"Beli Bonus\"<br /><br />·Putaran \"Beli Bonus\" dapat segera dipicu dari permainan dasar dengan membelinya seharga 100 kali lipat total taruhan saat ini",
+    "title_wild_bonus": "WILD PERMAINAN BONUS",
+    "wild_info_desc": "·Selama permainan dasar, simbol \"WILD\" akan dikumpulkan. Setelah pengumpulan penuh, akan ada kesempatan untuk memicu permainan bonus \"WILD\".<br /><br />·Perubahan taruhan menyebabkan kemajuan pengumpulan berubah.<br /><br />·Fitur pengumpulan \"WILD\" memiliki 3 jenis permainan bonus:<br /><br />1,Secara acak ubah simbol dari beberapa poros menjadi \"WILD\"<br /><br />2,Secara acak ubah beberapa simbol menjadi \"WILD\"<br /><br />3,Secara acak ubah beberapa jenis simbol menjadi \"WILD\"",
+    "title_scatter_bonus": "SCATTER PERMAINAN BONUS",
+    "scatter_info_desc": "·Selama permainan dasar, simbol \"SCATTER\" akan dikumpulkan. Setelah pengumpulan penuh, akan ada kesempatan untuk memicu permainan bonus \"SCATTER\".<br /><br />·Perubahan taruhan menyebabkan kemajuan pengumpulan berubah.<br /><br />·Fitur kumpulan \"SCATTER\" memiliki 2 jenis permainan bonus.<br /><br />1,Selama permainan bonus, pengganda bonus acak meningkat setelah setiap kemenangan.<br /><br />2,Selama permainan bonus, terima pengganda bonus acak setiap putaran.",
+    "title_jackpot_rule": "JACKPOT UTAMA",
+    "main_jackpot_rule_desc": "Jenis: MINI, MINOR, MAJOR, GRAND<br />Aturan: Keempat jackpot ini khusus untuk game ini.Jika seorang pemain mencapai salah satu dari jackpotutama ini, mereka akan memenangkan seluruh jumlahdari kumpulan jackpot yang bersangkutan.",
+    "special_jackpot_rule_desc": "Jackpot Khusus Terhubung<br />Jenis: SPECIAL JACKPOT<br />Aturan: Ini adalah kumpulan jackpot yang terhubung.Jika seorang pemain mencapai jackpot material kromatikyang sesuai (chromatic material jackpot), mereka akanmemenangkan bagian acak dari jumlah jackpot tersebut."
+}

@@ -1,0 +1,59 @@
+{
+    "datapicker": {
+        "title": "날짜 범위 선택",
+        "today": "오늘",
+        "lastDays": "최근 7일",
+        "custom": "사용자 지정",
+        "startLabel": "시작",
+        "endLabel": "종료",
+        "confirmText": "확인"
+    },
+    "title": "게임 기록",
+    "tableTitle": [
+        "시간",
+        "거래",
+        "베팅",
+        "승리"
+    ],
+    "totalTitle": "합계",
+    "noDataText": "게임 기록이 없습니다",
+    "copy_success": "복사 성공!",
+    "detail_title_compare": "빨강과 검정",
+    "detail_title_free": "프리 스핀",
+    "detail_title_normal": "일반 스핀",
+    "detailTableHead": [
+        "거래",
+        "베팅",
+        "승리",
+        "잔액"
+    ],
+    "roundText": "라운드",
+    "betSizeTitle": "베팅 크기",
+    "betLevelTitle": "베팅 레벨",
+    "symbolValueTitle": "심볼 값",
+    "payoutTitle": "지급",
+    "win_noDataText": "승리 조합 없음",
+    "winMulText": "승수",
+    "mulWinText": "총 당첨",
+    "scatterMulText": "스캐터 승수",
+    "ofAKindText": "종류",
+    "waysText": "방법",
+    "gamemodeText": {
+        "5": "보너스 게임 구매",
+        "40": "와일드 수집 보상",
+        "41": "스캐터 수집 보상"
+    },
+    "freeSpinText": "프리 스핀",
+    "lineText": "선",
+    "bonusDetailTitle": {
+        "200": "홍바오 보너스"
+    },
+    "detail_title_transaction": "거래",
+    "detail_title_date": "날짜",
+    "detail_title_time": "시간",
+    "detail_title_winscore": "승리",
+    "detail_bibeiWinText": "승리",
+    "detail_bibeiLoseText": "패배",
+    "detail_bibeiRedtext": "빨간색",
+    "detail_bibeiBlacktext": "검정"
+}

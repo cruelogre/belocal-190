@@ -1,0 +1,304 @@
+{
+    "symbol": {
+        "title": "Nilai Bayaran Simbol",
+        "desc": [
+            "·Simbol wild menggantikan semua simbol kecuali simbol scatter dan simbol pengali."
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "9.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 4
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 8
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 16
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "8.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 6
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 12
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 24
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 50
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 8
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 16
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 32
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 80
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 10
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 20
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 40
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 100
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 15
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 30
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 80
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 160
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 20
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 40
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 100
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 200
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "7",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 30
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 60
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 120
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 240
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "8",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 40
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 80
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 160
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 300
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "9",
+                "icon": "1.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 80
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 160
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 300
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 600
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "10",
+                "icon": "wild_1.png",
+                "desc": "simbol Wild"
+            },
+            {
+                "id": "11",
+                "icon": "icon_fuhao_0.png",
+                "desc": "simbol Scatter"
+            }
+        ]
+    },
+    "feature": [
+        {
+            "title": "Simbol Emas",
+            "icon": "tu_1.png",
+            "desc": [
+                "·Selama putaran apa pun, beberapa simbol (kecuali simbol wild dan simbol scatter) bisa saja berwarna emas.",
+                "·Di setiap babak baru setelah simbol baru berjatuhan, simbol apa pun yang emas yang terlibatdalam sebuah kemenangan di babak sebelumnyaakan diubah menjadi simbol wild."
+            ]
+        },
+        {
+            "title": "Fitur Wild",
+            "icon": "tu_2.png",
+            "desc": [
+                "·<img src=\"tu_3.png\"/>hanya akan muncul setelah menghilangkan simbol emas.",
+                "·Setelah<img src=\"tu_3.png\"/>muncul dan dihilangkan lagi,posisi awal simbol emas menjadi<img src=\"tu_4.png\"/>dan muncul secara acak 2X-50X.",
+                "·Ketika beberapa<img src=\"tu_4.png\"/>muncul, setelah pengganda terakumulasi,poin kemenangan akan dikalikan dengan pengganda."
+            ]
+        },
+        {
+            "title": "Fitur Putaran Gratis",
+            "icon": "tu_5.png",
+            "desc": [
+                "·3 simbol scatter yang muncul di mana saja akan memicu fitur putaran gratis dengan 5 putaran gratis. Setiap simbol scatter tambahan akan memicu 2 putaran gratis lagi."
+            ]
+        },
+        {
+            "icon": "tu_6.png",
+            "desc": [
+                "·Dalam free game, jika<img src=\"tu_4.png\"/>dan<img src=\"tu_7.png\"/>muncul secara bersamaan di roda putar, fitur permainan akan terpicu dan kedua pengganda akan saling dikalikan atau saling ditambahkan.",
+                "·Putaran gratis bisa dipicu ulang, maksimal 50 babak."
+            ]
+        },
+        {
+            "title": "Cara Untuk Menang",
+            "icon": "tu_8.png",
+            "desc": [
+                "·Simbol dibayar di mana saja di layar.",
+                "·Total jumlah simbol yang sama di layar di akhir spin menentukan nilai kemenangan."
+            ]
+        }
+    ]
+}

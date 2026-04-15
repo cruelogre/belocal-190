@@ -1,0 +1,55 @@
+
+wheel.png
+size: 72,80
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+d_box_1
+  rotate: true
+  xy: 2, 2
+  size: 19, 26
+  orig: 19, 26
+  offset: 0, 0
+  index: -1
+d_box_2
+  rotate: false
+  xy: 2, 23
+  size: 54, 55
+  orig: 54, 55
+  offset: 0, 0
+  index: -1
+d_up_zi_1
+  rotate: false
+  xy: 30, 2
+  size: 23, 19
+  orig: 23, 19
+  offset: 0, 0
+  index: -1
+d_up_zi_2
+  rotate: false
+  xy: 55, 2
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+d_up_zi_3
+  rotate: false
+  xy: 58, 59
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+d_up_zi_4
+  rotate: false
+  xy: 58, 59
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+d_up_zi_5
+  rotate: false
+  xy: 58, 38
+  size: 11, 19
+  orig: 12, 19
+  offset: 1, 0
+  index: -1

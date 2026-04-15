@@ -1,0 +1,173 @@
+{
+    "symbol": {
+        "title": "Symbol Payout Values",
+        "desc": [
+            "·Wild symbol substitutes for all symbols except Lucky Caishen symbol and Success Caishen symbol。",
+            "·Wild symbol appears in Fortune Gods Feature only。"
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 4
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 4
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 20
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 20
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "1.png",
+                "pays": [
+                   
+                ],
+                "desc": "Wild Symbol"
+            }    
+        ]
+    },
+    "feature": [
+        {
+            "title": "Fortune Gods Feature",
+            "icon": "<img src=\"tu_1.png\"/>  <img src=\"tu_2.png\"/>  ",
+            "desc": [
+                "·One or more Lucky Caishen symbol and/or Success Caishen symbol appearing anywhere on reels 2, 3 and/or 4 triggers the Fortune Gods Feature。",
+                "·During Fortune Gods Feature, all symbols (including Lucky Caishen symbol) on the reel(s) where Lucky Caishen symbol appears will transform into Wild symbols, whereas all symbols (including Success Caishen symbol) of reels 2, 3 and 4 on the row where Success Caishen symbol appears will transform into Wild symbols。",
+                "·After all wins are paid, all Wild symbols that appeared on the respective reel(s) will be held in their respective positions and the game will respin once。",
+                "·During the game respin, one or more Lucky Caishen symbols and/or Success Caishen symbols appearing on reels 2, 3 and/or 4 will retrigger the Fortune Gods Feature。"
+               
+            ]
+        },
+        {
+            "title": "Winning Bet Lines",
+            "icon": "tu_3.png",
+            "desc": [
+                "·Only the highest win per bet line is paid。",
+                "·Bet lines win if the winning symbols are in succession from the leftmost reel to right and from the rightmost reel to left。"
+            ]
+        }
+    
+    ]
+}

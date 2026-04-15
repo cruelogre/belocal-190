@@ -1,0 +1,21 @@
+{
+    "title_extra_bet": "Aposta Extra",
+    "box_title_extra_bet": "Aposta Extra",
+    "box_extra_desc": "Chance dupla de ganhar Rodadas Grátis",
+    "box_extra_switch_on": "ON",
+    "box_extra_switch_off": "OFF",
+    "extra_bet_desc": ".Chance dupla de ganhar \"Rodadas Gratis\"",
+    "title_buy_bonus": "Compra de Bonus",
+    "box_title_bonus_buy": "Comprar Rodada Grátis",
+    "box_bonus_buy_desc": "·A rodada 'Compra de Bônus' pode ser acionada instantaneamente a partir do jogo base, comprando-a por 100 vezes a aposta total atual",
+    "box_bonuse_buy_btn": "Comprar",
+    "bonus_buy_desc": "·Toque no botao \"Compra de Bonus\" para abrir o menu \"Compra de Bonus\"<br /><br />.A rodada \"Compra de Bonus\" pode ser acionada instantaneamente a partir do jogo base, comprando-a por 100 vezes a aposta total atual<br /><br />·Quando a função \"Aposta Extra\" está ativada, a função \"Compra Rodadas Gratis\" e desativada",
+    "bonus_buy_desc_no": "·Toque no botao \"Compra de Bonus\" para abrir o menu \"Compra de Bonus\"<br /><br />.A rodada \"Compra de Bonus\" pode ser acionada instantaneamente a partir do jogo base, comprando-a por 100 vezes a aposta total atual",
+    "title_wild_bonus": "WILD JOGO BÔNUS",
+    "wild_info_desc": "·Durante o jogo base, os simbolos \"WILD\" serão coletados. Uma vez que a coleçao esteja completa, havera uma chance de acionar o jogo de bonus \"WILD'<br /><br />·As mudancas nas apostas fazem com que o progresso da coleta mude.<br /><br />·A funcao de coleta \"WILD\" possui 3 tipos de jogos de bônus:<br /><br />1,Mude aleatoriamente o smbolo de varios eixos para \"WILD\"<br /><br />2,Mude aleatoriamente alguns simbolos para \"WILD\"<br /><br />3,Mude aleatoriamente varios tipos de simbolos para \"WILD\"",
+    "title_scatter_bonus": "SCATTER JOGO BÔNUS",
+    "scatter_info_desc": "·Durante o jogo base, os simbolos \"SCATTER\" serão coletados. Uma vez que a coleçao esteja completa, haverá uma chance de acionar o jogo de bonus \"SCATTER\".<br /><br />·As mudancas nas apostas fazem com que o progresso da coleta mude.<br /><br />·A funcionalidade de coleta \"SCATTER\" tem 2 tipos de jogos de bônus.<br /><br />1,Durante o jogo de bonus, o multiplicador de bonus aleatório aumenta após cada vitória.<br /><br />2,Durante o jogo de bonus, receba um multiplicador de bônus aleatório a cada rodada.",
+    "title_jackpot_rule": "Regras do Prêmio",
+    "main_jackpot_rule_desc": "Prêmio principal<br />tipo:MINI、MINOR、MAJOR、GRAND<br />regra:Esses quatro prêmios são exclusivos deste jogo. Se um jogador acertar qualquer um desses prêmios, ele ganhará o valor total daquele prêmio.",
+    "special_jackpot_rule_desc": "Fundo de Premiação para Colaboração<br />tipo:SPECIAL JACKPOT<br />regra:Este é um prêmio acumulado vinculado. Se um jogador atingir o prêmio acumulado correspondente, ele ganhará uma parte aleatória do valor total do prêmio."
+}

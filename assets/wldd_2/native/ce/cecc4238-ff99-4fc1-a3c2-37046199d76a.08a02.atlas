@@ -1,0 +1,300 @@
+
+icon_shaizi.png
+size: 1904,906
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shaizi1
+  rotate: true
+  xy: 1680, 161
+  size: 91, 99
+  orig: 99, 107
+  offset: 4, 4
+  index: -1
+shaizi2
+  rotate: true
+  xy: 1781, 179
+  size: 73, 76
+  orig: 81, 84
+  offset: 4, 4
+  index: -1
+shaizi_00000
+  rotate: false
+  xy: 1499, 254
+  size: 200, 200
+  orig: 275, 278
+  offset: 35, 36
+  index: -1
+shaizi_00002
+  rotate: false
+  xy: 1701, 254
+  size: 200, 200
+  orig: 275, 278
+  offset: 35, 36
+  index: -1
+shaizi_00003
+  rotate: false
+  xy: 1478, 10
+  size: 200, 218
+  orig: 275, 278
+  offset: 35, 36
+  index: -1
+shaizi_00004
+  rotate: false
+  xy: 205, 0
+  size: 200, 225
+  orig: 275, 278
+  offset: 35, 36
+  index: -1
+shaizi_00005
+  rotate: false
+  xy: 0, 0
+  size: 203, 225
+  orig: 275, 278
+  offset: 32, 36
+  index: -1
+shaizi_00006
+  rotate: false
+  xy: 1289, 682
+  size: 203, 224
+  orig: 275, 278
+  offset: 32, 36
+  index: -1
+shaizi_00007
+  rotate: false
+  xy: 1289, 682
+  size: 203, 224
+  orig: 275, 278
+  offset: 32, 36
+  index: -1
+shaizi_00008
+  rotate: false
+  xy: 1494, 682
+  size: 203, 224
+  orig: 275, 278
+  offset: 32, 36
+  index: -1
+shaizi_00009
+  rotate: false
+  xy: 1496, 456
+  size: 203, 224
+  orig: 275, 278
+  offset: 32, 36
+  index: -1
+shaizi_00010
+  rotate: false
+  xy: 1699, 682
+  size: 203, 224
+  orig: 275, 278
+  offset: 32, 36
+  index: -1
+shaizi_00011
+  rotate: false
+  xy: 1701, 456
+  size: 203, 224
+  orig: 275, 278
+  offset: 32, 36
+  index: -1
+shaizi_00012
+  rotate: false
+  xy: 1288, 456
+  size: 206, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00014
+  rotate: false
+  xy: 1075, 230
+  size: 210, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00015
+  rotate: false
+  xy: 1266, 4
+  size: 210, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00016
+  rotate: false
+  xy: 1287, 230
+  size: 210, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00017
+  rotate: false
+  xy: 437, 682
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00018
+  rotate: false
+  xy: 0, 681
+  size: 211, 225
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00019
+  rotate: false
+  xy: 0, 681
+  size: 211, 225
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00020
+  rotate: false
+  xy: 0, 454
+  size: 211, 225
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00021
+  rotate: false
+  xy: 0, 227
+  size: 211, 225
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00022
+  rotate: false
+  xy: 627, 4
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00023
+  rotate: false
+  xy: 649, 456
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00024
+  rotate: false
+  xy: 213, 230
+  size: 219, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00025
+  rotate: false
+  xy: 213, 230
+  size: 219, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00026
+  rotate: false
+  xy: 213, 682
+  size: 222, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00027
+  rotate: false
+  xy: 213, 456
+  size: 220, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00028
+  rotate: false
+  xy: 407, 4
+  size: 218, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00029
+  rotate: false
+  xy: 650, 682
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00030
+  rotate: false
+  xy: 434, 230
+  size: 213, 224
+  orig: 275, 278
+  offset: 28, 36
+  index: -1
+shaizi_00031
+  rotate: false
+  xy: 434, 230
+  size: 213, 224
+  orig: 275, 278
+  offset: 28, 36
+  index: -1
+shaizi_00032
+  rotate: false
+  xy: 649, 230
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00033
+  rotate: false
+  xy: 840, 4
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00034
+  rotate: false
+  xy: 862, 456
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00035
+  rotate: false
+  xy: 863, 682
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00036
+  rotate: false
+  xy: 862, 230
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00037
+  rotate: false
+  xy: 862, 230
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00038
+  rotate: false
+  xy: 1053, 4
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00039
+  rotate: false
+  xy: 435, 456
+  size: 212, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00040
+  rotate: false
+  xy: 1075, 456
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1
+shaizi_00041
+  rotate: false
+  xy: 1076, 682
+  size: 211, 224
+  orig: 275, 278
+  offset: 30, 36
+  index: -1

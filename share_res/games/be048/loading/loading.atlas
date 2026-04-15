@@ -1,0 +1,46 @@
+loading.png
+size:810,303
+filter:Linear,Linear
+scale:0.5
+body
+bounds:2,3,298,397
+rotate:90
+fly/a (1)
+bounds:681,67,43,16
+offsets:3,18,49,39
+fly/a (2)
+bounds:681,67,43,16
+offsets:3,18,49,39
+fly/a (3)
+bounds:678,15,49,12
+offsets:0,18,49,39
+rotate:90
+fly/a (4)
+bounds:678,3,48,10
+offsets:1,18,49,39
+fly/a (5)
+bounds:726,69,40,16
+offsets:2,10,49,39
+fly/a (6)
+bounds:720,87,27,24
+offsets:9,2,49,39
+fly/a (7)
+bounds:720,87,27,24
+offsets:9,2,49,39
+q/q_1
+bounds:613,2,63,53
+q/q_2
+bounds:615,66,64,45
+q/q_3
+bounds:681,85,26,37
+offsets:0,0,26,38
+rotate:90
+q/q_bj
+bounds:401,113,188,407
+rotate:90
+q/q_door_you
+bounds:401,57,54,212
+rotate:90
+q/q_door_zuo
+bounds:401,2,53,210
+rotate:90

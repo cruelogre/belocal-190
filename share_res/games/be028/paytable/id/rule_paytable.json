@@ -1,0 +1,204 @@
+{
+    "symbol": {
+        "title": "Nilai Bayaran Simbol",
+        "desc": [
+            "·Beberapa simbol di rol 2, 3, 4 dan/atau 5 bisa saja menempati 2 hingga 4 ruang simbol dan setiap simbol tersebut akan tampil sebagai simbol tunggal selama perhitungan pembayaran。",
+            "·Simbol wild menggantikan semua simbol kecuali simbol scatter, simbol wild hanya muncul di rol 2, 3, 4 dan 5 saja。"
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 2
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 3
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 50
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 20
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 100
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 10
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 35
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 150
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 15
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 50
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 300
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "1.png",
+                "pays": [
+                   
+                ],
+                "desc": "Wild Symbol"
+            }    
+        ]
+    },
+    "feature": [
+        {
+            "title": "Wild dalam Perjalanan",
+            "icon": "tu_3.png",
+			"desc": [
+                "·Selama putaran apapun, beberapa simbol (kecuali simbol wild dan simbol scatter) di rol 2, 3, 4 dan/atau 5 yang menempati ruang yang cukup untuk 2 hingga 4 simbol bisa saja memiliki bingkai perak di sekelilingnya。"
+               
+            ]
+        },
+		{
+			"icon": "tu_3.png",	
+			"desc": [
+                "·Pada setiap babak baru setelah simbol baru telah berjatuhan, simbol berbingkai perak apapun yang terlibat dalam sebuah kemenangan di babak sebelumnya akan diubah menjadi simbol yang dipilih secara acak (selain simbol wild dan simbol scatter) dengan bingkai emas di sekelilingnya。",
+				"·Di setiap babak baru setelah simbol baru berjatuhan, simbol apapun yang memiliki bingkai emas yang terlibat dalam kemenangan di babak sebelumnya akan diubah menjadi simbol wild。"
+				
+               
+            ]
+		},   
+        {
+            "title": "Pengali Simbol Money Piggy",
+            "icon": "tu_3.png",
+            "desc": [
+                "·Selama putaran permainan utama apa pun, setiap kali 1 atau lebih simbol money piggy muncul di rol, pengali kemenangan akan ditingkatkan sebesar 2 untuk setiap simbol money piggy sebelum kemenangan dibayarkan。"
+            ]
+        },
+        {
+            "title": "Fitur Putaran Gratis",
+            "icon": "tu_3.png",
+            "desc": [
+                "·4 simbol Scatter yang muncul di mana saja akan memicu Fitur Putaran Gratis dengan 10 putaran gratis. Setiap simbol Scatter tambahan akan memicu 2 putaran gratis lagi。"
+            ]
+        },
+		{
+			"icon": "tu_3.png",
+			"desc": [
+                "·Pada awal fitur putaran gratis, pengali kemenangan adalah ×2。",
+				"·Selama putaran gratis apa pun, setiap kali 1 atau lebih simbol money piggy muncul di rol, pengali kemenangan akan ditingkatkan sebesar 2 untuk setiap simbol money piggy sebelum kemenangan dibayarkan。",
+				"·Fitur putaran gratis bisa dipicu ulang。"
+               
+            ]
+		}, 
+        {
+            "title": "2,025-32,400 Cara",
+            "desc": [
+                "·Cara taruhan dimenangkan jika simbol-simbol yang menang tampil berurutan dari rol paling kiri ke rol paling kanan。",
+				"·Jumlah total kemenangan cara taruhan untuk setiap simbol dihitung dengan mengalikan jumlah simbol menang yang berdekatan pada setiap simbol dari rol paling kiri ke kanan。",
+                "·Pembayaran simbol pemenang dikalikan dengan. jumlah kemenangan jalan taruhan。",
+				"·Setelah bayaran dari setiap babak dibayarkan, semua simbol yang menang akan meledak dan memungkinkan simbol di atasnya untuk jatuh dan memulai babak baru。",
+				"·Tambahan kombinasi yang menang akan dihitung di setiap babak hingga tidak ada lagi kombinasi yang menang untuk dihitung。"
+            ]
+        }
+    
+    ]
+}

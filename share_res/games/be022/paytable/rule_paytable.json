@@ -1,0 +1,203 @@
+{
+    "symbol": {
+        "title": "Symbol Payout Values",
+        "desc": [
+            "·At every spin, any combinations of 8 or more matching symbols appear anywhere on the reels will result in a winning combination.",
+            "·For every winning combination, payout is made for each symbol according to the Paytable.",
+            "·After the payout of every round is made, all winning symbols will explode allowing the symbols above them to cascade down for a new round.",
+            "·Additional winning combination will be tallied in every round until no more winning combination can be tallied.",
+            "·All wins shown in cash."
+        ],
+        "count": [
+            "15+",
+            "13~14",
+            "12",
+            "11",
+            "10",
+            "9",
+            "8"
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "icon1.png",
+                "sort": 0,
+                "values": [
+                    30,
+                    20,
+                    10,
+                    9,
+                    8,
+                    6,
+                    5
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "sort": 0,
+                "icon": "icon2.png",
+                "values": [
+                    50,
+                    25,
+                    15,
+                    10,
+                    9,
+                    8,
+                    6
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "sort": 0,
+                "icon": "icon3.png",
+                "values": [
+                    50,
+                    30,
+                    20,
+                    15,
+                    10,
+                    9,
+                    8
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "sort": 0,
+                "icon": "icon4.png",
+                "values": [
+                    60,
+                    40,
+                    30,
+                    20,
+                    15,
+                    10,
+                    9
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "sort": 0,
+                "icon": "icon5.png",
+                "values": [
+                    80,
+                    50,
+                    40,
+                    30,
+                    20,
+                    15,
+                    10
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "sort": 1,
+                "icon": "icon6.png",
+                "values": [
+                    100,
+                    60,
+                    50,
+                    40,
+                    30,
+                    25,
+                    20
+                ],
+                "desc": ""
+            },
+            {
+                "id": "7",
+                "sort": 1,
+                "icon": "icon7.png",
+                "values": [
+                    150,
+                    80,
+                    60,
+                    50,
+                    40,
+                    30,
+                    20
+                ],
+                "desc": ""
+            },
+            {
+                "id": "8",
+                "sort": 1,
+                "icon": "icon8.png",
+                "values": [
+                    200,
+                    100,
+                    80,
+                    60,
+                    50,
+                    40,
+                    25
+                ],
+                "desc": ""
+            },
+            {
+                "id": "9",
+                "sort": 1,
+                "icon": "icon9.png",
+                "values": [
+                    250,
+                    150,
+                    100,
+                    80,
+                    60,
+                    50,
+                    30
+                ],
+                "desc": ""
+            },
+            {
+                "id": "10",
+                "sort": 1,
+                "icon": "icon10.png",
+                "values": [
+                    300,
+                    200,
+                    150,
+                    100,
+                    80,
+                    60,
+                    40
+                ],
+                "desc": ""
+            },
+            {
+                "id": "11",
+                "icon": "icon11.png",
+                "values": [
+                    "Scatter symbol"
+                ],
+                "desc": "Scatter symbol"
+            }
+        ]
+    },
+    "feature": [
+        {
+            "title": "Multiplier Symbol",
+            "icon": "desc1.png",
+            "desc": [
+                "·During any main game spin, 1 or more Multiplier symbols with values ranged from x2 to x5 may appear on the reels.",
+                "·At the end of the spin, all multipliers from the Multiplier symbol on the reels will be added together and the total win of that spin will be multiplied by the total win multiplier."
+            ]
+        },
+        {
+            "title": "Free Spins Feature",
+            "icon": "desc2.png",
+            "desc": [
+                "·3 Scatter symbols appearing anywhere will trigger the Free Spins Feature with 10 free spins.",
+                "·Each additional Scatter symbol will trigger 2 more free spins.",
+                "·During any free spin, 1 or more Multiplier symbols with values ranged from x5 to x50 may appear on the reels.",
+                "·At the end of every free spin, all multipliers from the Multiplier symbol on the reels will be added together and the total win of that free spin will be multiplied by the total win multiplier.",
+                "·2 Scatter symbols appearing anywhere during the Free Spins Feature will award 5 more free spins.",
+                "·Free spins can be retriggered."
+            ]
+        }
+    ]
+}

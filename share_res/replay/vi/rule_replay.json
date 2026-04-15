@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "Không có dữ liệu",
+    "tab_type_lastwin": "CHIẾN THẮNG GẦN ĐÂY NHẤT",
+    "tab_type_mytop": "CHIẾN THẮNG HÀNG ĐẦU CỦA TÔI",
+    "detail_title_date": "NGÀY",
+    "detail_title_time": "THỜI GIAN",
+    "detail_title_betid": "MÃ CƯỢC",
+    "detail_title_betscore": "CƯỢC",
+    "detail_title_winscore": "THẮNG",
+    "detail_btn_watchreplay": "XEM LẠI",
+    "detail_btn_create_link": "TẠO LIÊN KẾT",
+    "table_title_time": "Thời gian",
+    "table_title_winx": "WinX",
+    "table_title_win": "Thắng",
+    "quit_tip1": "Bạn đã thoát trò chơi thành công",
+    "quit_tip2": "Nhấn nút bên dưới để quay lại trò chơi.",
+    "quit_btn_return": "Quay lại trò chơi",
+    "quit_btn_lobby": "Quay lại Sảnh"
+}

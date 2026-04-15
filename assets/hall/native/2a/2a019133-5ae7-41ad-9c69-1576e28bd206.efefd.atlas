@@ -1,0 +1,412 @@
+
+fish_room_type3.png
+size: 1444,269
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Coin_001
+  rotate: false
+  xy: 1401, 27
+  size: 39, 36
+  orig: 39, 36
+  offset: 0, 0
+  index: -1
+Coin_002
+  rotate: true
+  xy: 1337, 2
+  size: 23, 20
+  orig: 23, 20
+  offset: 0, 0
+  index: -1
+Coin_003
+  rotate: false
+  xy: 766, 99
+  size: 12, 14
+  orig: 12, 14
+  offset: 0, 0
+  index: -1
+Coin_004
+  rotate: true
+  xy: 893, 2
+  size: 26, 24
+  orig: 26, 24
+  offset: 0, 0
+  index: -1
+Coin_005
+  rotate: true
+  xy: 1421, 97
+  size: 23, 21
+  orig: 23, 21
+  offset: 0, 0
+  index: -1
+Coin_006
+  rotate: false
+  xy: 858, 2
+  size: 33, 26
+  orig: 33, 26
+  offset: 0, 0
+  index: -1
+qiu_00000
+  rotate: true
+  xy: 1016, 34
+  size: 76, 85
+  orig: 128, 128
+  offset: 25, 15
+  index: -1
+qiu_00001
+  rotate: true
+  xy: 538, 2
+  size: 90, 86
+  orig: 128, 128
+  offset: 13, 17
+  index: -1
+qiu_00002
+  rotate: false
+  xy: 441, 51
+  size: 95, 87
+  orig: 128, 128
+  offset: 14, 18
+  index: -1
+qiu_00003
+  rotate: true
+  xy: 1046, 112
+  size: 93, 85
+  orig: 128, 128
+  offset: 16, 19
+  index: -1
+qiu_00004
+  rotate: false
+  xy: 1133, 138
+  size: 94, 83
+  orig: 128, 128
+  offset: 14, 20
+  index: -1
+qiu_00005
+  rotate: false
+  xy: 781, 32
+  size: 92, 81
+  orig: 128, 128
+  offset: 16, 21
+  index: -1
+qiu_00006
+  rotate: true
+  xy: 1361, 178
+  size: 89, 78
+  orig: 128, 128
+  offset: 17, 23
+  index: -1
+qiu_00007
+  rotate: false
+  xy: 926, 35
+  size: 88, 76
+  orig: 128, 128
+  offset: 17, 23
+  index: -1
+zi_002
+  rotate: false
+  xy: 256, 77
+  size: 183, 61
+  orig: 183, 61
+  offset: 0, 0
+  index: -1
+zi_003
+  rotate: false
+  xy: 927, 207
+  size: 183, 60
+  orig: 183, 61
+  offset: 0, 0
+  index: -1
+上臂
+  rotate: true
+  xy: 875, 30
+  size: 83, 49
+  orig: 83, 49
+  offset: 0, 0
+  index: -1
+上臂前毛
+  rotate: false
+  xy: 1212, 75
+  size: 34, 61
+  orig: 34, 61
+  offset: 0, 0
+  index: -1
+上臂後毛
+  rotate: false
+  xy: 969, 5
+  size: 42, 28
+  orig: 42, 28
+  offset: 0, 0
+  index: -1
+上身
+  rotate: false
+  xy: 2, 3
+  size: 252, 264
+  orig: 252, 264
+  offset: 0, 0
+  index: -1
+下顎
+  rotate: true
+  xy: 1248, 87
+  size: 50, 65
+  orig: 50, 65
+  offset: 0, 0
+  index: -1
+中背毛
+  rotate: false
+  xy: 766, 115
+  size: 159, 152
+  orig: 159, 152
+  offset: 0, 0
+  index: -1
+前爪
+  rotate: false
+  xy: 1308, 30
+  size: 47, 53
+  orig: 47, 53
+  offset: 0, 0
+  index: -1
+前爪_0
+  rotate: false
+  xy: 1357, 27
+  size: 42, 36
+  orig: 55, 36
+  offset: 0, 0
+  index: -1
+前背毛
+  rotate: false
+  xy: 626, 13
+  size: 108, 79
+  orig: 108, 79
+  offset: 0, 0
+  index: -1
+前臂
+  rotate: true
+  xy: 1361, 65
+  size: 55, 58
+  orig: 55, 58
+  offset: 0, 0
+  index: -1
+前臂毛
+  rotate: true
+  xy: 781, 2
+  size: 28, 50
+  orig: 28, 50
+  offset: 0, 0
+  index: -1
+右眉毛
+  rotate: false
+  xy: 926, 2
+  size: 41, 31
+  orig: 41, 31
+  offset: 0, 0
+  index: -1
+右眼球
+  rotate: false
+  xy: 1359, 7
+  size: 17, 18
+  orig: 17, 18
+  offset: 0, 0
+  index: -1
+右角
+  rotate: false
+  xy: 1143, 85
+  size: 67, 51
+  orig: 67, 51
+  offset: 0, 0
+  index: -1
+右邊鬍子
+  rotate: false
+  xy: 1315, 85
+  size: 44, 38
+  orig: 44, 38
+  offset: 0, 0
+  index: -1
+右鬍鬚
+  rotate: true
+  xy: 927, 113
+  size: 92, 117
+  orig: 92, 117
+  offset: 0, 0
+  index: -1
+左眉毛
+  rotate: true
+  xy: 1013, 10
+  size: 22, 54
+  orig: 22, 54
+  offset: 0, 0
+  index: -1
+左眼球
+  rotate: false
+  xy: 1378, 10
+  size: 16, 15
+  orig: 16, 15
+  offset: 0, 0
+  index: -1
+左角
+  rotate: true
+  xy: 1103, 2
+  size: 36, 54
+  orig: 36, 54
+  offset: 0, 0
+  index: -1
+左邊鬍子
+  rotate: false
+  xy: 1159, 2
+  size: 27, 45
+  orig: 27, 45
+  offset: 0, 0
+  index: -1
+左鬍鬚
+  rotate: true
+  xy: 1229, 139
+  size: 61, 92
+  orig: 61, 92
+  offset: 0, 0
+  index: -1
+底座
+  rotate: false
+  xy: 256, 140
+  size: 283, 127
+  orig: 283, 127
+  offset: 0, 0
+  index: -1
+後爪
+  rotate: false
+  xy: 833, 2
+  size: 23, 28
+  orig: 23, 28
+  offset: 0, 0
+  index: -1
+後爪_0
+  rotate: true
+  xy: 1229, 205
+  size: 16, 22
+  orig: 41, 41
+  offset: 0, 0
+  index: -1
+後背毛
+  rotate: true
+  xy: 1112, 223
+  size: 44, 140
+  orig: 44, 140
+  offset: 0, 0
+  index: -1
+手臂
+  rotate: true
+  xy: 430, 8
+  size: 41, 106
+  orig: 41, 106
+  offset: 0, 0
+  index: -1
+腳掌
+  rotate: false
+  xy: 1302, 3
+  size: 33, 25
+  orig: 33, 25
+  offset: 0, 0
+  index: -1
+腹部
+  rotate: true
+  xy: 541, 94
+  size: 173, 223
+  orig: 173, 223
+  offset: 0, 0
+  index: -1
+臉頰
+  rotate: false
+  xy: 1254, 202
+  size: 105, 65
+  orig: 105, 65
+  offset: 0, 0
+  index: -1
+舌頭
+  rotate: true
+  xy: 1069, 7
+  size: 25, 32
+  orig: 25, 32
+  offset: 0, 0
+  index: -1
+金幣堆
+  rotate: false
+  xy: 256, 5
+  size: 172, 70
+  orig: 172, 70
+  offset: 0, 0
+  index: -1
+頭上蓋
+  rotate: false
+  xy: 1248, 41
+  size: 58, 44
+  orig: 64, 44
+  offset: 0, 0
+  index: -1
+頭毛1
+  rotate: true
+  xy: 1143, 49
+  size: 34, 65
+  orig: 34, 65
+  offset: 0, 0
+  index: -1
+頭毛2
+  rotate: false
+  xy: 1323, 125
+  size: 36, 75
+  orig: 36, 75
+  offset: 0, 0
+  index: -1
+頭毛3
+  rotate: false
+  xy: 736, 2
+  size: 43, 90
+  orig: 43, 90
+  offset: 0, 0
+  index: -1
+頭毛4
+  rotate: true
+  xy: 1361, 122
+  size: 54, 78
+  orig: 54, 78
+  offset: 0, 0
+  index: -1
+頭毛5
+  rotate: false
+  xy: 1188, 2
+  size: 57, 37
+  orig: 57, 37
+  offset: 0, 0
+  index: -1
+頭毛6
+  rotate: true
+  xy: 1103, 40
+  size: 70, 38
+  orig: 90, 95
+  offset: 20, 0
+  index: -1
+鬍子中
+  rotate: true
+  xy: 1210, 49
+  size: 24, 34
+  orig: 24, 34
+  offset: 0, 0
+  index: -1
+鬍子右
+  rotate: false
+  xy: 1421, 65
+  size: 14, 30
+  orig: 14, 31
+  offset: 0, 0
+  index: -1
+鬍子左
+  rotate: true
+  xy: 1112, 207
+  size: 14, 19
+  orig: 14, 19
+  offset: 0, 0
+  index: -1
+鼻子上顎
+  rotate: false
+  xy: 1247, 6
+  size: 53, 33
+  orig: 53, 33
+  offset: 0, 0
+  index: -1

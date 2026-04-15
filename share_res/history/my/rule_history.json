@@ -1,0 +1,59 @@
+{
+    "datapicker": {
+        "title": "ရက်စွဲအကွာအဝေး ရွေးချယ်ပါ",
+        "today": "ယနေ့",
+        "lastDays": "ပြီးခဲ့သော ၇ ရက်",
+        "custom": "စိတ်ကြိုက်",
+        "startLabel": "စတင်",
+        "endLabel": "ပြီးဆုံး",
+        "confirmText": "အတည်ပြုပါ"
+    },
+    "title": "ဂိမ်းမှတ်တမ်း",
+    "tableTitle": [
+        "အချိန်",
+        "ငွေကြေးလုပ်ငန်းစဉ်",
+        "လောင်းကြေး",
+        "အနိုင်ရ"
+    ],
+    "totalTitle": "စုစုပေါင်း",
+    "noDataText": "ဂိမ်းမှတ်တမ်း မရှိပါ",
+    "copy_success": "ကူးယူခြင်း အောင်မြင်ပါသည်!",
+    "detail_title_compare": "နီနှင့် အမည်း",
+    "detail_title_free": "အခမဲ့လှည့်",
+    "detail_title_normal": "ပုံမှန်လှည့်",
+    "detailTableHead": [
+        "ငွေကြေးလုပ်ငန်းစဉ်",
+        "လောင်းကြေး",
+        "အနိုင်ရ",
+        "ကျန်ငွေ"
+    ],
+    "roundText": "အကြိမ်",
+    "betSizeTitle": "လောင်းကြေး အရွယ်",
+    "betLevelTitle": "လောင်းပမာဏ",
+    "symbolValueTitle": "သင်္ကေတတန်ဖိုး",
+    "payoutTitle": "ပေးငွေဖွဲ့စည်းမှု",
+    "win_noDataText": "အနိုင်ရ ပေါင်းစည်းမှု မရှိပါ",
+    "winMulText": "အနိုင် မြှောက်ကိန်း",
+    "mulWinText": "စုစုပေါင်း အနိုင်",
+    "scatterMulText": "Scatter မြှောက်ကိန်း",
+    "ofAKindText": "အမျိုးအစား",
+    "waysText": "နည်းလမ်းများ",
+    "gamemodeText": {
+        "5": "ဘောနပ်စ်ဂိမ်း ဝယ်ယူရန်",
+        "40": "Wild အစုအဝေးဆု",
+        "41": "Scatter အစုအဝေးဆု"
+    },
+    "freeSpinText": "အခမဲ့လှည့်",
+    "lineText": "ရှုး",
+    "bonusDetailTitle": {
+        "200": "ဘော်နက်ဆု"
+    },
+    "detail_title_transaction": "ငွေကြေးလုပ်ငန်းစဉ်",
+    "detail_title_date": "ရက်စွဲ",
+    "detail_title_time": "အချိန်",
+    "detail_title_winscore": "အနိုင်ရ",
+    "detail_bibeiWinText": "အနိုင်",
+    "detail_bibeiLoseText": "ရှုံး",
+    "detail_bibeiRedtext": "အနီ",
+    "detail_bibeiBlacktext": "အနက်"
+}

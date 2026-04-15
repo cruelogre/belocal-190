@@ -1,0 +1,138 @@
+[
+    {
+        "icon": "spin.png",
+        "title": "Tombol Putar",
+        "items": [
+            "·Ketuk untuk mulai putaran pada Taruhan Dasar, Besar Taruhan dan TingkatanTaruhan saat ini.",
+            "·Ketuk tombol atau area permainan selama putaran berlangsung untuk menghentikan rol.",
+            "·Tekan tombol <Spasi> untuk memulai putaran di Taruhan Dasar, Besaran Taruhan dan Tingkatan Taruhan saat ini.(hanyaberlaku untuk versi PC)",
+            "·Tekan dan Tahan tombol <Spasi> untuk melanjutkan putaran permainan sampai tombol dilepaskan. (hanya berlaku untuk versi PC)"
+        ]
+    },
+    {
+        "icon": "stop.png",
+        "title": "Berhenti",
+        "items": [
+            "·Ketuk untuk menghentikan Putaran Otomatis. Angka pada tombol menunjukkan sisa jumlah Putaran Otomatis."
+        ]
+    },
+    {
+        "icon": "shaft_operation.png",
+        "title": "Operasi Gulungan",
+        "items": [
+            "·Klik pada sumbu rotasi mana pun untuk memicu rotasi sumbu tunggal.",
+            "·Tekan lama pada simbol apa pun pada gulungan pemintalan untuk melihat informasi pembayaran simbol tersebut."
+        ]
+    },
+    {
+        "icon": "paytable_shortcuts.png",
+        "title": "Pintasan Tabel Pembayaran",
+        "items": [
+            "·Klik drop-down untuk memunculkan jendela pintasan pembayaran."
+        ]
+    },
+    {
+        "icon": "minus.png",
+        "title": "Kurang",
+        "items": [
+            "·Ketuk untuk mengurangi Jumlah Taruhan."
+        ]
+    },
+    {
+        "icon": "plus.png",
+        "title": "Tambah",
+        "items": [
+            "·Ketuk untuk menambah Jumlah Taruhan."
+        ]
+    },
+    {
+        "icon": "spin_options.png",
+        "title": "Pilihan Putaran",
+        "items": [
+            "·Kecepatan Putaran bisa diatur ke Normal atau Turbo (durasi putaran utama berkurang).",
+            "·Putaran Otomatis secara otomatis memainkan permainan untuk sejumlahputaran yang telah dipilih.",
+            "·Putaran Otomatis: Ketuk untuk memilih jumlah Putaran Otomatis.Pilihan Taruhan."
+        ]
+    },
+    {
+        "icon": "bet_options.png",
+        "title": "Pilihan Taruhan",
+        "items": [
+            "·Besaran Taruhan: Geser untuk menentukan Besaran Taruhan.",
+            "·Tingkatan Taruhan: Geser untukmenentukan Tingkatan Taruhan.",
+            "·Jumlah Taruhan: Geser untuk menentukan Jumlah Taruhan.",
+            "·Taruhan Maksimal: Ketuk untuk mengaturBesaran Taruhan dan Tingkatan Taruhan kenilai maksimal."
+        ]
+    },
+    {
+        "icon": "buy_bonus.png",
+        "title": "Beli Bonus",
+        "items": [
+            "·Ketuk tombol \"Beli Bonus\" untuk membuka menu \"Beli Bonus\".",
+            "·Putaran \"Beli Bonus\" dapat segera dipicu dari permainan dasar dengan membelinya seharga 100 kali lipat total taruhan saat ini.",
+            "·Ketika fitur \"Taruhan Ekstra\" diaktifkan, fitur \"Beli Putaran Gratis\" dinonaktifkan."
+        ],
+        "items2": [
+            "·Ketuk tombol \"Beli Bonus\" untuk membuka menu \"Beli Bonus\".",
+            "·Putaran \"Beli Bonus\" dapat segera dipicu dari permainan dasar dengan membelinya seharga 100 kali lipat total taruhan saat ini."
+        ]
+    },
+    {
+        "icon": "balance.png",
+        "title": "Saldo",
+        "items": [
+            "·Ketuk untuk menampilkan saldo daridompet yang tersedia."
+        ]
+    },
+    {
+        "icon": "bet_amount.png",
+        "title": "Jumlah Taruhan",
+        "items": [
+            "·Ketuk untuk menampilkan Pilihan Taruhan."
+        ]
+    },
+    {
+        "icon": "win_amount.png",
+        "title": "Menang",
+        "items": [
+            "·Ketuk untuk menampilkan Riwayat Permainan."
+        ]
+    },
+    {
+        "icon": "menu.png",
+        "title": "Pengaturan Tambahan",
+        "items": [
+            "·Ketuk untuk mengakses pengaturan tambahan."
+        ]
+    },
+    {
+        "icon": "history.png",
+        "title": "Riwayat Permainan",
+        "items": [
+            "·Menunjukkan rincian permainan yang dimainkan sebelumnya.",
+            "·Gulir sampai ke bawah untuk memuat lebih banyak catatan.",
+            "·Ketuk<img src=\"share_res/paytable/history_2.png\"/>untuk memilih tanggalpermainan yang ingin ditampilkan dalam Riwayat."
+        ]
+    },
+    {
+        "icon": "rules.png",
+        "title": "Peraturan Permainan",
+        "items": [
+            "·Menampilkan tabel pembayaran, fungsi tombol, dan permainan unggulan."
+        ]
+    },
+    {
+        "icon": "sound.png",
+        "title": "Suara",
+        "items": [
+            "·Ketuk untuk MENYALAKAN atau MEMATIKAN suara."
+        ]
+    },
+    {
+        "icon": "return.png",
+        "title": "Return",
+        "items": [
+            "·Ketuk untuk keluar dari permainan."
+        ]
+    }
+]

@@ -1,0 +1,27 @@
+
+icon_lingdang.png
+size: 217,84
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+ld1
+  rotate: false
+  xy: 195, 62
+  size: 22, 22
+  orig: 24, 24
+  offset: 1, 1
+  index: -1
+ld2
+  rotate: true
+  xy: 0, 1
+  size: 83, 105
+  orig: 85, 107
+  offset: 1, 1
+  index: -1
+ld3
+  rotate: true
+  xy: 107, 0
+  size: 84, 86
+  orig: 86, 88
+  offset: 1, 1
+  index: -1

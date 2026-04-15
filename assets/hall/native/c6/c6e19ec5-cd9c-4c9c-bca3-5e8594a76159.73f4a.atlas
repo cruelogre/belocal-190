@@ -1,0 +1,167 @@
+
+h5_gx.png
+size: 762,760
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+byga_00000
+  rotate: false
+  xy: 621, 93
+  size: 139, 77
+  orig: 478, 85
+  offset: 14, 5
+  index: -1
+byga_00003
+  rotate: false
+  xy: 511, 172
+  size: 175, 82
+  orig: 478, 85
+  offset: 13, 0
+  index: -1
+byga_00005
+  rotate: false
+  xy: 251, 88
+  size: 199, 82
+  orig: 478, 85
+  offset: 13, 0
+  index: -1
+byga_00007
+  rotate: false
+  xy: 2, 4
+  size: 223, 82
+  orig: 478, 85
+  offset: 13, 0
+  index: -1
+byga_00009
+  rotate: false
+  xy: 2, 88
+  size: 247, 82
+  orig: 478, 85
+  offset: 13, 0
+  index: -1
+byga_00011
+  rotate: false
+  xy: 2, 172
+  size: 272, 82
+  orig: 478, 85
+  offset: 13, 0
+  index: -1
+byga_00013
+  rotate: false
+  xy: 381, 424
+  size: 294, 82
+  orig: 478, 85
+  offset: 14, 0
+  index: -1
+byga_00016
+  rotate: false
+  xy: 405, 592
+  size: 330, 82
+  orig: 478, 85
+  offset: 15, 0
+  index: -1
+byga_00018
+  rotate: false
+  xy: 2, 256
+  size: 354, 82
+  orig: 478, 85
+  offset: 16, 0
+  index: -1
+byga_00020
+  rotate: false
+  xy: 2, 424
+  size: 377, 82
+  orig: 478, 85
+  offset: 17, 0
+  index: -1
+byga_00022
+  rotate: false
+  xy: 2, 592
+  size: 401, 82
+  orig: 478, 85
+  offset: 19, 0
+  index: -1
+byga_00024
+  rotate: false
+  xy: 2, 676
+  size: 408, 82
+  orig: 478, 85
+  offset: 36, 0
+  index: -1
+byga_00026
+  rotate: false
+  xy: 2, 508
+  size: 400, 82
+  orig: 478, 85
+  offset: 64, 0
+  index: -1
+byga_00029
+  rotate: false
+  xy: 2, 340
+  size: 366, 82
+  orig: 478, 85
+  offset: 102, 0
+  index: -1
+byga_00031
+  rotate: false
+  xy: 412, 676
+  size: 337, 82
+  orig: 478, 85
+  offset: 131, 0
+  index: -1
+byga_00033
+  rotate: false
+  xy: 404, 508
+  size: 311, 82
+  orig: 478, 85
+  offset: 159, 0
+  index: -1
+byga_00035
+  rotate: false
+  xy: 370, 340
+  size: 286, 82
+  orig: 478, 85
+  offset: 185, 0
+  index: -1
+byga_00037
+  rotate: false
+  xy: 358, 256
+  size: 259, 82
+  orig: 478, 85
+  offset: 212, 0
+  index: -1
+byga_00039
+  rotate: false
+  xy: 276, 172
+  size: 233, 82
+  orig: 478, 85
+  offset: 239, 0
+  index: -1
+byga_00042
+  rotate: false
+  xy: 227, 4
+  size: 193, 82
+  orig: 478, 85
+  offset: 279, 0
+  index: -1
+byga_00044
+  rotate: false
+  xy: 452, 88
+  size: 167, 82
+  orig: 478, 85
+  offset: 305, 0
+  index: -1
+byga_00046
+  rotate: false
+  xy: 422, 5
+  size: 140, 81
+  orig: 478, 85
+  offset: 331, 1
+  index: -1
+byga_00048
+  rotate: false
+  xy: 564, 9
+  size: 113, 77
+  orig: 478, 85
+  offset: 358, 5
+  index: -1

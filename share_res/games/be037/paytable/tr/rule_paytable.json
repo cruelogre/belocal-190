@@ -1,0 +1,304 @@
+{
+    "symbol": {
+        "title": "Valor de pagos de símbolos",
+        "desc": [
+            "·Wild sembolü, Scatter sembolü dışında her sembolün yerine geçer."
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "9.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 4
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 8
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 16
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "8.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 6
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 12
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 24
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 50
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 8
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 16
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 32
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 80
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 10
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 20
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 40
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 100
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 15
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 30
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 80
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 160
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 20
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 40
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 100
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 200
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "7",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 30
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 60
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 120
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 240
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "8",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 40
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 80
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 160
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 300
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "9",
+                "icon": "1.png",
+                "pays": [
+                    {
+                        "from": 8,
+                        "to": 9,
+                        "value": 80
+                    },
+                    {
+                        "from": 10,
+                        "to": 11,
+                        "value": 160
+                    },
+                    {
+                        "from": 12,
+                        "to": 14,
+                        "value": 300
+                    },
+                    {
+                        "from": 15,
+                        "to": 30,
+                        "value": 600
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "10",
+                "icon": "wild_1.png",
+                "desc": "Wild sembolü"
+            },
+            {
+                "id": "11",
+                "icon": "icon_fuhao_0.png",
+                "desc": "Scatter sembolü"
+            }
+        ]
+    },
+    "feature": [
+        {
+            "title": "Altın Semboller",
+            "icon": "tu_1.png",
+            "desc": [
+                "·Herhangi bir dönüş sırasında bazı semboller (wild sembolü ve scatter sembolü hariç) altın renkte görünebilir.",
+                "·Yeni semboller aşağı doğru yer değiştirdikten sonra her yeni turda, önceki turda kazanca katkıda bulunan herhangi bir altın sembol, wild sembolüne dönüşecektir."
+            ]
+        },
+        {
+            "title": "Wild Özel",
+            "icon": "tu_2.png",
+            "desc": [
+                "·<img src=\"tu_3.png\"/>yalnızca altın sembolü kaldırıldıktan sonra görünebilir.",
+                "·<img src=\"tu_3.png\"/>görünür ve tekrar kaldırılursa, orijinal Altın Sembol konumu bir ▢'ye dönüşür ve rasgele 2X-50X arası çarpan görünür.",
+                "·Birden fazla<img src=\"tu_4.png\"/>görünürse, çarpanlar birikir ve kazanç miktarı toplam çarpan ile çarpılır."
+            ]
+        },
+        {
+            "title": "Ücretsiz Döndürme Mini Oyunu",
+            "icon": "tu_5.png",
+            "desc": [
+                "·Herhangi bir yerde 3 scatter sembolü görünürse, 5 ücretsiz dönüş ile ücretsiz dönüşler özelliğini tetikler. Her ek scatter sembolü 5 daha fazla ücretsiz dönüş tetikler."
+            ]
+        },
+        {
+            "icon": "tu_6.png",
+            "desc": [
+                "·Ücretsiz oyunda, hem<img src=\"tu_4.png\"/>hem de<img src=\"tu_7.png\"/>makaralarda eş zamanlı görünürse, iki çarpanın ya birbirleriyle çarpılacağı ya da toplanacağı özel bir özellik tetiklenir.",
+                "·Ücretsiz dönüşler yeniden tetiklenebilir ve ücretsiz oyunun maksimum sayısı 50'dir."
+            ]
+        },
+        {
+            "title": "Kazanç Yolları",
+            "icon": "tu_8.png",
+            "desc": [
+                "·Semboller ekranda herhangi bir yerde ödeme yapar.",
+                "·Bir dönüşün sonunda ekranda aynı sembolün toplam sayısı, kazanç değerini belirler."
+            ]
+        }
+    ]
+}

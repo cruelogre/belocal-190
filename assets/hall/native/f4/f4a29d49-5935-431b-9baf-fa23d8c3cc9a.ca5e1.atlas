@@ -1,0 +1,118 @@
+
+fish_room_type2.png
+size: 658,658
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+123/M_BG
+  rotate: false
+  xy: 311, 477
+  size: 283, 179
+  orig: 283, 179
+  offset: 0, 0
+  index: -1
+123/M_Fish
+  rotate: false
+  xy: 2, 331
+  size: 307, 325
+  orig: 307, 325
+  offset: 0, 0
+  index: -1
+123/M_Green
+  rotate: false
+  xy: 2, 72
+  size: 224, 257
+  orig: 224, 257
+  offset: 0, 0
+  index: -1
+123/M_Money_1
+  rotate: false
+  xy: 596, 526
+  size: 33, 45
+  orig: 33, 45
+  offset: 0, 0
+  index: -1
+123/M_Money_2
+  rotate: true
+  xy: 150, 6
+  size: 64, 70
+  orig: 64, 70
+  offset: 0, 0
+  index: -1
+123/M_Money_3
+  rotate: true
+  xy: 596, 573
+  size: 83, 57
+  orig: 83, 57
+  offset: 0, 0
+  index: -1
+123/M_Money_4
+  rotate: false
+  xy: 2, 2
+  size: 146, 68
+  orig: 146, 68
+  offset: 0, 0
+  index: -1
+123/M_Number_O
+  rotate: false
+  xy: 301, 35
+  size: 194, 53
+  orig: 194, 53
+  offset: 0, 0
+  index: -1
+123/M_Purple
+  rotate: false
+  xy: 301, 90
+  size: 152, 115
+  orig: 152, 115
+  offset: 0, 0
+  index: -1
+123/M_Title
+  rotate: false
+  xy: 301, 207
+  size: 200, 83
+  orig: 200, 83
+  offset: 0, 0
+  index: -1
+2_拆圖/Y_1
+  rotate: false
+  xy: 565, 257
+  size: 91, 218
+  orig: 91, 218
+  offset: 0, 0
+  index: -1
+2_拆圖/Y_2
+  rotate: true
+  xy: 311, 292
+  size: 183, 252
+  orig: 183, 252
+  offset: 0, 0
+  index: -1
+S_Light
+  rotate: false
+  xy: 455, 124
+  size: 81, 81
+  orig: 81, 81
+  offset: 0, 0
+  index: -1
+c2
+  rotate: true
+  xy: 228, 52
+  size: 277, 71
+  orig: 281, 75
+  offset: 2, 2
+  index: -1
+eyes_2/2_Eye_O_L
+  rotate: false
+  xy: 455, 101
+  size: 28, 21
+  orig: 28, 21
+  offset: 0, 0
+  index: -1
+eyes_2/2_Eye_O_R
+  rotate: false
+  xy: 503, 260
+  size: 43, 30
+  orig: 43, 30
+  offset: 0, 0
+  index: -1

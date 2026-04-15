@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "कोई डेटा नहीं",
+    "tab_type_lastwin": "नवीनतम जीत",
+    "tab_type_mytop": "मेरी शीर्ष जीत",
+    "detail_title_date": "तारीख",
+    "detail_title_time": "समय",
+    "detail_title_betid": "शर्त आईडी",
+    "detail_title_betscore": "शर्त",
+    "detail_title_winscore": "जीत",
+    "detail_btn_watchreplay": "पुनः देखें",
+    "detail_btn_create_link": "लिंक बनाएं",
+    "table_title_time": "समय",
+    "table_title_winx": "गुणक",
+    "table_title_win": "जीत",
+    "quit_tip1": "आपने सफलतापूर्वक खेल छोड़ दिया है",
+    "quit_tip2": "खेल में लौटने के लिए नीचे दिए गए बटन को दबाएं।",
+    "quit_btn_return": "खेल में लौटें",
+    "quit_btn_lobby": "लॉबी में लौटें"
+}

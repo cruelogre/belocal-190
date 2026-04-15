@@ -1,0 +1,84 @@
+{
+    "symbol": {
+        "title": "Symbol Payout Values",
+        "desc": [
+            "·Wild symbol substitutes for all symbols.",
+            "·Wild symbol appears on reels 1 and 3 only."
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "icon1.png",
+                "awards": "3",
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "icon2.png",
+                "awards": 5,
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "icon3.png",
+                "awards": "10",
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "icon4.png",
+                "awards": "20",
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "icon5.png",
+                "awards": "50",
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "icon6.png",
+                "awards": 100,
+                "desc": ""
+            },
+            {
+                "id": "7",
+                "icon": "icon7.png",
+                "awards": "<span style=\"color:#00c2ff\">Simbol Wild</span>",
+                "desc": ""
+            }
+        ]
+    },
+    "feature": [
+        {
+            "title": "Stacked Wilds with Prize Multipliers",
+            "icon": "desc1.png",
+            "desc": [
+                "·Stack 2 Wild Symbols on reel 1 or reel 3 to multiply the prize by 5x.",
+                "·Stack 3 Wild Symbols on reel 1 or reel 3 to multiply the prize by 10x.",
+                "·If stacked Wilds appear on both reel 1 and reel 3, their prize multipliers are added together.",
+                "·Players have a chance to win up to 20x the prize multiplier.",
+                "·When Reels 1 and 3 are both filled with Stacked Wilds, if all symbols on Reel 2 are identical, you will instantly be awarded a 30x prize multiplier."
+            ]
+        },
+        {
+            "title": "Lucky Horse Re-Spin Feature",
+            "icon": "desc2.png",
+            "desc": [
+                "·The Re-Spin Feature may be randomly triggered during any spin while the reels are spinning.",
+                "·During the Re-Spin Feature, one symbol will be randomly selected. Reel 2 will only contain this randomly selected symbol or blank spaces, while reels 1 and 3 will only be filled with full columns of Wild Symbols.",
+                "·After all reels stop spinning, if one or more target symbols (the randomly selected symbol) appear on reel 2, reel 2 will re-spin, and all previously landed symbols will remain locked in their positions.",
+                "·After all reels stop spinning, if no target symbols (the randomly selected symbol) appear on reel 2, the Re-Spin Feature will end and the prize will be paid out."
+            ]
+        },
+        {
+            "title": "Paylines",
+            "icon": "desc3.png",
+            "desc": [
+                "·Only the highest payout is awarded per winning payline.",
+                "·Payline prizes are awarded from left to right across the reels."
+            ]
+        }
+    ]
+}

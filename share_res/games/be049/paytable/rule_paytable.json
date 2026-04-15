@@ -1,0 +1,284 @@
+{
+    "symbol": {
+        "title": "符号赔付值",
+        "desc": [
+            "·百搭符号可替代除<img src=\"icon11.png\"/>,<img src=\"train.png\"/> 和 <img src=\"gold.png\"/>外所有符号。"
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "icon1.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 4
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "icon2.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 4
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "icon3.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 20
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "icon4.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 20
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "icon5.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "icon6.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "7",
+                "icon": "icon7.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 70
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "8",
+                "icon": "icon8.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 10
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 20
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 150
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "9",
+                "icon": "icon9.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 15
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 30
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 200
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "10",
+                "icon": "icon10.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 20
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 70
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 350
+                    }
+                ],
+                "desc": "Wild Symbol"
+            }
+        ]
+    },
+    "feature": [
+        {
+            "title": "特色",
+            "desc": [
+                "·出现<img src=\"icon11.png\"/>时,可能会随机触发免费游戏。",
+                "·此外,出现3个<img src=\"icon11.png\"/>可触发免费游戏。",
+                "·在免费游戏期间,<img src=\"icon4.png\"/>,<img src=\"icon3.png\"/>,<img src=\"icon2.png\"/>,<img src=\"icon1.png\"/>将被移除。",
+                "·出现<img src=\"gold.png\"/>时,可能会随机触发黄金快车奖励。",
+                "·此外,出现2个<img src=\"train.png\"/>可触发黄金快车奖励。",
+                "·可获得累积奖金和金币奖励。",
+                "·特色收集越多,触发对应特殊玩法概率越高。",
+                "·收集进度每个投注档位单独计算,最多保留30天。"
+            ]
+        },
+        {
+            "title": "免费旋转模式",
+            "desc": [
+                "·出现<img src=\"icon11.png\"/>时,可能会随机触发免费游戏。",
+                "·出现3个或更多<img src=\"icon11.png\"/>时,可触发免费游戏,可获得10次免费游戏。",
+                "·在免费游戏期间,<img src=\"icon4.png\"/>,<img src=\"icon3.png\"/>,<img src=\"icon2.png\"/>,<img src=\"icon1.png\"/>会被移除。",
+                "·免费游戏可以重新触发。",
+                "·在免费游戏期间,可触发黄金列车奖励。"
+            ]
+        },
+        {
+            "title": "黄金列车奖励",
+            "icon": "desc1.png",
+            "desc": [
+                "·当2个或更多<img src=\"gold.png\"/>出现在转轴的任意位置时,黄金列车奖励将被触发。",
+                "·奖金游戏模式期间,只有<img src=\"gold.png\"/>,<img src=\"silver.png\"/>和<img src=\"icon11.png\"/>会出现在转轴上。",
+                "·黄金列车游戏开始时,转轴上的所有奖金符号都会转换为<img src=\"silver.png\"/>,并显示1x至5x的投注倍数。",
+                "·黄金列车游戏开始时,将获得3次奖金旋转,并且每个新的<img src=\"gold.png\"/>,<img src=\"silver.png\"/>或<img src=\"icon11.png\"/>都会使奖金旋转的次数重置回3。",
+                "·<img src=\"silver.png\"/>将显示未1x至5x的投注倍数。"
+            ]
+        },
+        {
+            "icon": "desc2.png"
+        },
+        {
+            "desc": [
+                "·每个<img src=\"gold.png\"/>将为其本身,以及该奖励旋转中,转轴上的其他可见符号加上1x。",
+                "·每个<img src=\"train.png\"/>将为其本身,以及该奖励旋转和随后的奖励旋转中,转轴上的其他可见符号加上1x。",
+                "··若转轴上有3个<img src=\"gold.png\"/>,则这3个<img src=\"gold.png\"/>将合并为1个<img src=\"train.png\"/>,而该符号的奖金值为3个<img src=\"gold.png\"/>的奖金值的总和。",
+                "·当奖励旋转的次数达0时,奖励游戏模式结束。"
+            ]
+        },
+        {
+            "title": "243路中奖",
+            "icon": "desc3.png",
+            "desc": [
+                "·从左到右相邻的符号组合均可获胜。"
+            ]
+        }
+    ]
+}

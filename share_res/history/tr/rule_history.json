@@ -1,0 +1,59 @@
+{
+    "datapicker": {
+        "title": "Tarih Aralığı Seçin",
+        "today": "Bugün",
+        "lastDays": "Son 7 Gün",
+        "custom": "Özel",
+        "startLabel": "Başlangıç",
+        "endLabel": "Bitiş",
+        "confirmText": "Onayla"
+    },
+    "title": "Oyun Geçmişi",
+    "tableTitle": [
+        "Saat",
+        "İşlem",
+        "Bahis",
+        "Kazanç"
+    ],
+    "totalTitle": "Toplam",
+    "noDataText": "Oyun Geçmişi Yok",
+    "copy_success": "Kopyalama başarılı!",
+    "detail_title_compare": "Kırmızı ve Siyah",
+    "detail_title_free": "Ücretsiz Döndürme",
+    "detail_title_normal": "Normal Döndürme",
+    "detailTableHead": [
+        "İşlem",
+        "Bahis",
+        "Kazanç",
+        "Bakiye"
+    ],
+    "roundText": "Tur",
+    "betSizeTitle": "Bahis Tutarı",
+    "betLevelTitle": "Bahis Seviyesi",
+    "payoutTitle": "Ödeme",
+    "win_noDataText": "Kazanç kombinasyonu yok",
+    "symbolValueTitle": "Sembol Değeri",
+    "winMulText": "Kazanç Çarpanı",
+    "mulWinText": "Toplam Kazanç",
+    "scatterMulText": "Scatter Çarpanı",
+    "ofAKindText": "tür",
+    "waysText": "Yollar",
+    "gamemodeText": {
+        "5": "Bonus Oyunu Satın Al",
+        "40": "Wild Toplama Ödülü",
+        "41": "Scatter Toplama Ödülü"
+    },
+    "freeSpinText": "Ücretsiz Döndürme",
+    "lineText": "Çizgi",
+    "bonusDetailTitle": {
+        "200": "Kırmızı Bonus"
+    },
+    "detail_title_transaction": "İşlem",
+    "detail_title_date": "Tarih",
+    "detail_title_time": "Saat",
+    "detail_title_winscore": "Kazanç",
+    "detail_bibeiWinText": "Kazan",
+    "detail_bibeiLoseText": "Kaybet",
+    "detail_bibeiRedtext": "Kırmızı",
+    "detail_bibeiBlacktext": "Siyah"
+}

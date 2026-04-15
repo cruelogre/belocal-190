@@ -1,0 +1,152 @@
+
+free_in.png
+size: 1572,1962
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bw_vfx_e_add
+  rotate: false
+  xy: 585, 1620
+  size: 358, 341
+  orig: 358, 341
+  offset: 0, 0
+  index: -1
+free100
+  rotate: false
+  xy: 183, 1773
+  size: 400, 188
+  orig: 400, 188
+  offset: 0, 0
+  index: -1
+free12
+  rotate: false
+  xy: 83, 1818
+  size: 98, 143
+  orig: 98, 143
+  offset: 0, 0
+  index: -1
+free9
+  rotate: false
+  xy: 945, 1576
+  size: 602, 385
+  orig: 602, 385
+  offset: 0, 0
+  index: -1
+txb/txb_00000
+  rotate: false
+  xy: 1, 1248
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00001
+  rotate: false
+  xy: 525, 1051
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00002
+  rotate: false
+  xy: 1049, 1051
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00003
+  rotate: false
+  xy: 1, 723
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00004
+  rotate: false
+  xy: 525, 526
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00005
+  rotate: false
+  xy: 1049, 526
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00006
+  rotate: false
+  xy: 1, 198
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00007
+  rotate: false
+  xy: 525, 1
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00009
+  rotate: false
+  xy: 1049, 1
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+wh_vfx_b_screen
+  rotate: false
+  xy: 1, 1881
+  size: 80, 80
+  orig: 80, 80
+  offset: 0, 0
+  index: -1
+
+free_in2.png
+size: 1652,1575
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+free13
+  rotate: false
+  xy: 1, 272
+  size: 602, 1302
+  orig: 602, 1302
+  offset: 0, 0
+  index: -1
+txb/txb_00010
+  rotate: false
+  xy: 605, 1051
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00011
+  rotate: false
+  xy: 605, 526
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00012
+  rotate: false
+  xy: 1129, 1051
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00013
+  rotate: false
+  xy: 1129, 526
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1
+txb/txb_00014
+  rotate: false
+  xy: 605, 1
+  size: 522, 523
+  orig: 522, 523
+  offset: 0, 0
+  index: -1

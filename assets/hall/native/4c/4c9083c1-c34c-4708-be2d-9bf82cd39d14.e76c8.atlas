@@ -1,0 +1,20 @@
+
+jackpot_down.png
+size: 643,274
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+light_bj_02
+  rotate: false
+  xy: 386, 17
+  size: 255, 255
+  orig: 255, 255
+  offset: 0, 0
+  index: -1
+light_bj_down_01
+  rotate: false
+  xy: 2, 2
+  size: 382, 270
+  orig: 382, 299
+  offset: 0, 6
+  index: -1

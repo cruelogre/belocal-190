@@ -1,0 +1,204 @@
+{
+    "symbol": {
+        "title": "Sembol Kazanç Tutarları",
+        "desc": [
+            "·2, 3, 4 ve/veya 5. makaralardaki bazı semboller 2 ila 4 sembollük alanı kaplayabilir ve bu sembollerin her biri ödeme hesaplamaları sırasında tek bir sembol olarak değerlendirilecektir。",
+            "·Wild sembolü, Scatter sembolü hariç tüm sembollerin yerine geçer; wild sembolü yalnızca 2, 3, 4 ve 5. makaralarda görünür。"
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 2
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 3
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 50
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 20
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 100
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 10
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 35
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 150
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 15
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 50
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 300
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "1.png",
+                "pays": [
+                   
+                ],
+                "desc": "Wild Symbol"
+            }    
+        ]
+    },
+    "feature": [
+        {
+            "title": "Yolda Vahşi Doğa",
+            "icon": "tu_3.png",
+			"desc": [
+                "·Her dönüş sırasında, 2, 3, 4 ve/veya 5. makaralarda 2 ila 4 sembollük alanı kaplayan bazı sembollerin (wild sembolü ve scatter sembolü hariç) etrafında gümüş bir çerçeve olabilir。"
+               
+            ]
+        },
+		{
+			"icon": "tu_3.png",	
+			"desc": [
+                "·Yeni semboller aşağı doğru aktıktan sonraki her yeni turda, önceki turda kazançta yer alan gümüş çerçeveli sembol(ler), etrafında altın çerçeve bulunan rastgele seçilmiş bir sembole (wild sembolü ve scatter sembolü hariç) dönüştürülecektir。",
+				"·Yeni semboller aşağı doğru aktıktan sonraki her yeni turda, önceki turda kazançta yer alan altın çerçeveli sembol(ler) Wild sembolüne dönüştürülecektir。"
+				
+               
+            ]
+		},   
+        {
+            "title": "Para Kumbarası Sembolü Çarpanı",
+            "icon": "tu_3.png",
+            "desc": [
+                "·Ana oyun dönüşleri sırasında, makaralarda 1 veya daha fazla para domuzcuğu sembolü göründüğünde, kazançlar ödenmeden önce her para domuzcuğu sembolü için kazanç çarpanı 2 artırılır。"
+            ]
+        },
+        {
+            "title": "Ücretsiz Döndürme Mini Oyunu",
+            "icon": "tu_3.png",
+            "desc": [
+                "·4 Herhangi bir yerde görülen 4 adet Scatter sembolü, 10 ücretsiz döndürme ile birlikte Ücretsiz Döndürme Mini Oyunu'nu tetikler. Her bir ek Scatter sembolü ise 2 adet daha ücretsiz döndürme sağlar。"
+            ]
+        },
+		{
+			"icon": "tu_3.png",
+			"desc": [
+                "·Ücretsiz döndürme özelliğinin başlangıcında, kazanç çarpanı x2'dir。",
+				"·Herhangi bir ücretsiz döndürme sırasında, makaralarda 1 veya daha fazla para domuzcuğu sembolü göründüğünde, kazançlar ödenmeden önce her para domuzcuğu sembolü için kazanç çarpanı 2 artırılır。",
+				"·Ücretsiz dönüşler yeniden tetiklenebilir。"
+               
+            ]
+		}, 
+        {
+            "title": "2,025-32,400 Yol",
+            "desc": [
+                "·Bahis yönleri, en sol çarktan başlayarak soldan sağa doğru eşleşen sembollerle kazandırır。",
+				"·Her sembolün toplam kazanan bahis yönü sayısı, en soldan sağa doğru bitişik kazanan sembollerin sayısının çarpımıyla belirlenir。",
+                "·Kazanan sembolün ödemesi, kazanan bahis yollarının sayısı ile çarpılır。",
+				"·Her turun ödemesi yapıldıktan sonra, tüm kazanç sembolleri patlar ve üzerlerindeki sembollerin yeni bir tur için aşağı kaymasına izin verir。",
+				"·Her turda ek kazanç kombinasyonları sayılır, daha fazla kazanç kombinasyonu sayılıncaya kadar bu işlem devam eder。"
+            ]
+        }
+    
+    ]
+}

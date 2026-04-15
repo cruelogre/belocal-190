@@ -1,0 +1,21 @@
+{
+    "title_extra_bet": "Cưoc thêm",
+    "box_title_extra_bet": "Cược thêm",
+    "box_extra_desc": "Cơ hội gấp đôi để thắng Quay Miễn Phí'",
+    "box_extra_switch_on": "BẬT",
+    "box_extra_switch_off": "TẮT",
+    "extra_bet_desc": "·Cơ hoi gap đoi đe thắng \"Quay Miễn Phí\"",
+    "title_buy_bonus": "Mua Bonus",
+    "box_title_bonus_buy": "Mua Quay Miễn Phí",
+    "box_bonus_buy_desc": "·Vòng Mua Bonus có thể được kích hoạt ngay lập tức từ tro chơi cơ bản bằng cách mua nó với 100 lần tổng Cược hiện tại",
+    "box_bonuse_buy_btn": "Mua",
+    "bonus_buy_desc": "·Nhan vao nut 'Mua Bonus' đe mo menu \"Mua Bonus\"<br /><br />·Vong \"Mua Bonus\" co the đuoc kích hoat ngay lap tức từ trò choi co ban bang cach mua no voi 100 lan tong cưoc hiện tại<br /><br />·Khi tính nang \"Cuoc them\" đuoc kích hoat, tính nang Mua Quay mien phi' bị vo hieu hoa",
+    "bonus_buy_desc_no": "·Nhan vao nut 'Mua Bonus' đe mo menu \"Mua Bonus\"<br /><br />·Vong \"Mua Bonus\" co the đuoc kích hoat ngay lap tức từ trò choi co ban bang cach mua no voi 100 lan tong cưoc hiện tại",
+    "title_wild_bonus": "WILD TRO CHƠI THƯỞNG",
+    "wild_info_desc": "·Trong luc choi co ban, cac bieu tuong \"WILD\" se đưoc thu thập. Mot khi viec thu thap day đu, se co co hội kích hoạt trò choi thưởng \"WILD\".<br /><br />·Sự thay đổi cưoc se lam thay đổi tien trình thu thập.<br /><br />·Tính nang thu thập \"WILD\" có 3 loại trò thưởng:<br /><br />1, Ngẫu nhien thay đổi bieu tuong cua mot so truc thành \"WILD\"<br /><br />2, Ngẫu nhiên thay đổi một số biểu tượng thành \"WILD\"<br /><br />3, Ngẫu nhiên thay đổi một so loại biểu tượng thành \"WILD\"",
+    "title_scatter_bonus": "SCATTER TRÒ CHƠI THƯỞNG",
+    "scatter_info_desc": "·Trong luc choi co ban, cac bieu tuong \"SCATTER\" se được thu thập. Mot khi viec thu thap đay đu, se co co hội kích hoạt tro choi thưởng \"SCATTER\".<br /><br />·Sự thay đổi cưoc se lam thay đổi tiến trình thu thập.<br /><br />·\"SCATTER\" tinh nang thu thap co 2 loai tro choi thuởng.<br /><br />1,Trong trò chơi thưởng, bội số thưởng ngẫu nhiên tăng sau mỗi lần thắng.<br /><br />2, Trong trò chơi thưởng, mỗi lượt quay nhận được bội số thưởng ngau nhiên.",
+    "title_jackpot_rule": "Quy tắc về quỹ giải thưởng",
+    "main_jackpot_rule_desc": "Tổng giải thưởng<br />kiểu:MINI、MINOR、MAJOR、GRAND<br />Thể lệ: Bốn giải thưởng này là duy nhất trong trò chơi này. Nếu người chơi trúng bất kỳ giải thưởng nào trong số này, họ sẽ thắng toàn bộ số tiền của giải thưởng đó.",
+    "special_jackpot_rule_desc": "Quỹ giải thưởng hợp tác<br />kiểu:SPECIAL JACKPOT<br />Thể lệ: Đây là một quỹ giải thưởng liên kết. Nếu người chơi trúng giải thưởng tương ứng, họ sẽ nhận được một phần ngẫu nhiên của tổng số tiền thưởng."
+}

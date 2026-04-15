@@ -1,0 +1,268 @@
+{
+    "symbol": {
+        "title": "Valor de pagos de símbolos",
+        "desc": [
+            "·Wild sembolü, Scatter sembolü dışında her sembolün yerine geçer.",
+            "·Altın sembolü sadece 2, 3, 4 ve 5. çarklarda çıkar."
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "9.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 1
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 3
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 6
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "8.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 1
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 3
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 6
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 2
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 4
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 10
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 3
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 5
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 12
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 3
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 5
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 12
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "7",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 6
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "8",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 20
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 40
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "9",
+                "icon": "1.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 10
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 25
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 50
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "10",
+                "icon": "wild.png",
+                "desc": "Wild sembolü"
+            },
+            {
+                "id": "11",
+                "icon": "s_scatter.png",
+                "desc": "Scatter sembolü"
+            }
+        ]
+    },
+    "feature": [
+        {
+            "title": "Altın Kaplama Sembolleri",
+            "icon": "tu_1.png",
+            "desc": [
+                "·Her dönüş sırasında, 2, 3 ve/veya 4 numaralı makaralardaki bazı semboller (Wild ve Scatter hariç) altın renkli olabilir.",
+                "·Yeni sembollerin düşmesiyle oluşan her yeni turda, önceki turda kazançta rol oynayan herhangi bir altın kaplama sembolü, Wild sembolüne dönüştürülür."
+            ]
+        },
+        {
+            "title": "Çarpan",
+            "icon": "tu_2.png",
+            "desc": [
+                "·Herhangi bir dönüş sırasında, tüm kazançlar makaraların üstünde gösterilen çarpanla çarpılır; ilk turda x1 ile başlanır.",
+                "·İlk turdaki herhangi bir kazanç, ikinci turun çarpanını x2'ye yükseltir.",
+                "·İkinci turdaki herhangi bir kazanç, üçüncü turun çarpanını x3'e yükseltir.",
+                "·Üçüncü turdaki herhangi bir kazanç, dördüncü turun (ve sonrası) çarpanını x5'e yükseltir."
+            ]
+        },
+        {
+            "title": "Ücretsiz Döndürme Mini Oyunu",
+            "icon": "tu_6.png",
+            "desc": [
+                "·Herhangi bir yerde görünen 3 Scatter sembolü, 10 ücretsiz dönüş ile Ücretsiz Dönüşler Özelliğini tetikler. Her ek Scatter sembolü 2 adet daha ücretsiz dönüş tetikler."
+            ]
+        },
+        {
+            "icon": "tu_3.png",
+            "desc": [
+                "·Ücretsiz Dönüşler Özelliği sırasında, 3 numaralı makaradaki tüm semboller (Wild sembolü ve Scatter sembolü hariç) altın renkte görünür.",
+                "·Makaraların üstündeki çarpanlar sırasıyla x3, x6, x9 ve x15'e yükseltilecektir.",
+                "·Ücretsiz dönüşler yeniden tetiklenebilir."
+            ]
+        },
+        {
+            "title": "2.000 Yön",
+            "desc": [
+                "·Kazançlı semboller en sol makaradan sağa sırayla yer alırsa bahis yolları kazanır."
+            ]
+        },
+        {
+            "icon": "tu_4.png",
+            "desc": [
+                "·Her sembol için kazanlı bahis yollarının toplam sayısı, en sol makaradan sağa doğru her makaradaki bitişik kazanlı sembollerin sayısı çarpılarak hesaplanır.",
+                "·Her turun ödemesi yapıldıktan sonra tüm kazanlı semboller patlayacak ve üzerlerindeki sembollerin yeni bir tur için aşağıya akmasını sağlayacaktır.",
+                "·Her turda ek kazançlı kombinasyonlar sayılacaktır; bu işlem daha fazla kazançlı kombinasyon sayılana kadar devam edecektir."
+            ]
+        }
+    ]
+}

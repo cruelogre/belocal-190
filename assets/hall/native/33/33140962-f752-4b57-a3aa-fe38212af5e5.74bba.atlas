@@ -1,0 +1,62 @@
+
+win_box.png
+size: 805,752
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+aa (1)
+  rotate: false
+  xy: 2, 297
+  size: 659, 149
+  orig: 661, 149
+  offset: 2, 0
+  index: -1
+aa (2)
+  rotate: false
+  xy: 2, 448
+  size: 659, 149
+  orig: 661, 149
+  offset: 0, 0
+  index: -1
+bj
+  rotate: false
+  xy: 2, 149
+  size: 659, 146
+  orig: 659, 146
+  offset: 0, 0
+  index: -1
+box_up
+  rotate: true
+  xy: 754, 9
+  size: 659, 45
+  orig: 659, 45
+  offset: 0, 0
+  index: -1
+light_bj
+  rotate: false
+  xy: 2, 2
+  size: 659, 145
+  orig: 659, 145
+  offset: 0, 0
+  index: -1
+light_cut
+  rotate: false
+  xy: 2, 599
+  size: 750, 151
+  orig: 750, 151
+  offset: 0, 0
+  index: -1
+up_1
+  rotate: true
+  xy: 754, 670
+  size: 80, 49
+  orig: 81, 49
+  offset: 0, 0
+  index: -1
+up_2
+  rotate: true
+  xy: 663, 63
+  size: 534, 42
+  orig: 654, 42
+  offset: 0, 0
+  index: -1

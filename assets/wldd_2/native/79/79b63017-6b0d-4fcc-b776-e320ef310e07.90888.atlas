@@ -1,0 +1,97 @@
+
+bg_free_light.png
+size: 903,1172
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+txc/txc_00022
+  rotate: true
+  xy: 450, 993
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00023
+  rotate: true
+  xy: 0, 812
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00024
+  rotate: true
+  xy: 450, 812
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00025
+  rotate: false
+  xy: 0, 362
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00026
+  rotate: true
+  xy: 0, 181
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00027
+  rotate: true
+  xy: 0, 0
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00028
+  rotate: false
+  xy: 181, 362
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00029
+  rotate: false
+  xy: 362, 362
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00030
+  rotate: true
+  xy: 450, 181
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00031
+  rotate: true
+  xy: 450, 0
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00032
+  rotate: false
+  xy: 543, 362
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00033
+  rotate: false
+  xy: 724, 362
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1
+txc/txc_00034
+  rotate: true
+  xy: 0, 993
+  size: 179, 448
+  orig: 187, 465
+  offset: 8, 9
+  index: -1

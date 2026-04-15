@@ -1,0 +1,59 @@
+{
+    "datapicker": {
+        "title": "Chọn khoảng thời gian",
+        "today": "Hôm nay",
+        "lastDays": "7 ngày gần nhất",
+        "custom": "Tùy chỉnh",
+        "startLabel": "Bắt đầu",
+        "endLabel": "Kết thúc",
+        "confirmText": "Xác nhận"
+    },
+    "title": "Lịch sử trò chơi",
+    "tableTitle": [
+        "Thời gian",
+        "Giao dịch",
+        "Cược",
+        "Thắng"
+    ],
+    "totalTitle": "Tổng cộng",
+    "noDataText": "Không có lịch sử trò chơi",
+    "copy_success": "Sao chép thành công!",
+    "detail_title_compare": "Đỏ và Đen",
+    "detail_title_free": "Quay miễn phí",
+    "detail_title_normal": "Vòng quay thường",
+    "detailTableHead": [
+        "Mã giao dịch",
+        "Cược",
+        "Thắng",
+        "Số dư"
+    ],
+    "roundText": "Vòng",
+    "betSizeTitle": "Kích thước cược",
+    "betLevelTitle": "Mức cược",
+    "symbolValueTitle": "Giá trị biểu tượng",
+    "payoutTitle": "Tổ hợp thắng",
+    "win_noDataText": "Không có tổ hợp thắng",
+    "winMulText": "Hệ số thắng",
+    "mulWinText": "Tổng thắng",
+    "scatterMulText": "Hệ số Scatter",
+    "ofAKindText": "loại",
+    "waysText": "Cách",
+    "gamemodeText": {
+        "5": "Mua trò chơi thưởng",
+        "40": "Phần thưởng thu thập Wild",
+        "41": "Phần thưởng thu thập Scatter"
+    },
+    "freeSpinText": "Quay miễn phí",
+    "lineText": "Dòng",
+    "bonusDetailTitle": {
+        "200": "Thưởng Bao Lì Xì"
+    },
+    "detail_title_transaction": "Mã giao dịch",
+    "detail_title_date": "NGÀY",
+    "detail_title_time": "THỜI GIAN",
+    "detail_title_winscore": "THẮNG",
+    "detail_bibeiWinText": "chiến thắng",
+    "detail_bibeiLoseText": "thất bại",
+    "detail_bibeiRedtext": "đỏ",
+    "detail_bibeiBlacktext": "đen"
+}

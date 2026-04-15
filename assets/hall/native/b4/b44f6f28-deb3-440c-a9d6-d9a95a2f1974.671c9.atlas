@@ -1,0 +1,55 @@
+
+vip.png
+size: 110,51
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+a_01
+  rotate: false
+  xy: 2, 2
+  size: 71, 47
+  orig: 71, 47
+  offset: 0, 0
+  index: -1
+a_down_zi_1
+  rotate: true
+  xy: 75, 34
+  size: 15, 19
+  orig: 17, 19
+  offset: 1, 0
+  index: -1
+a_down_zi_2
+  rotate: false
+  xy: 88, 13
+  size: 5, 19
+  orig: 5, 19
+  offset: 0, 0
+  index: -1
+a_down_zi_3
+  rotate: false
+  xy: 96, 30
+  size: 12, 19
+  orig: 12, 19
+  offset: 0, 0
+  index: -1
+a_up_zi_1
+  rotate: false
+  xy: 75, 19
+  size: 11, 13
+  orig: 11, 13
+  offset: 0, 0
+  index: -1
+a_up_zi_2
+  rotate: true
+  xy: 95, 25
+  size: 3, 13
+  orig: 3, 13
+  offset: 0, 0
+  index: -1
+a_up_zi_3
+  rotate: false
+  xy: 75, 4
+  size: 9, 13
+  orig: 9, 13
+  offset: 0, 0
+  index: -1

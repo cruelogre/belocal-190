@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "No Data",
+    "tab_type_lastwin": "LATEST WINS",
+    "tab_type_mytop": "MY TOP WINS",
+    "detail_title_date": "DATE",
+    "detail_title_time": "TIME",
+    "detail_title_betid": "TICKET ID",
+    "detail_title_betscore": "BET",
+    "detail_title_winscore": "WIN",
+    "detail_btn_watchreplay": "WATCH REPLAY",
+    "detail_btn_create_link": "CREATE LINK",
+    "table_title_time": "Time",
+    "table_title_winx": "WinX",
+    "table_title_win": "Win",
+    "quit_tip1": "You have quit the game successfully",
+    "quit_tip2": "Press the button below to return the game.",
+    "quit_btn_return": "Return to Game",
+    "quit_btn_lobby": "Back to Lobby"
+}

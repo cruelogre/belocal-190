@@ -1,0 +1,279 @@
+
+bydl_by.png
+size: 1404,1402
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1
+  rotate: true
+  xy: 301, 963
+  size: 243, 201
+  orig: 245, 203
+  offset: 1, 1
+  index: -1
+100
+  rotate: false
+  xy: 503, 547
+  size: 293, 269
+  orig: 293, 269
+  offset: 0, 0
+  index: -1
+2
+  rotate: true
+  xy: 975, 1075
+  size: 325, 391
+  orig: 325, 391
+  offset: 0, 0
+  index: -1
+200
+  rotate: true
+  xy: 510, 1005
+  size: 395, 463
+  orig: 395, 463
+  offset: 0, 0
+  index: -1
+4
+  rotate: false
+  xy: 298, 689
+  size: 194, 112
+  orig: 194, 112
+  offset: 0, 0
+  index: -1
+88
+  rotate: false
+  xy: 2, 1208
+  size: 506, 192
+  orig: 506, 192
+  offset: 0, 0
+  index: -1
+99
+  rotate: true
+  xy: 975, 760
+  size: 313, 326
+  orig: 313, 326
+  offset: 0, 0
+  index: -1
+YP
+  rotate: true
+  xy: 1358, 1037
+  size: 36, 39
+  orig: 36, 39
+  offset: 0, 0
+  index: -1
+YP1
+  rotate: false
+  xy: 1303, 876
+  size: 52, 45
+  orig: 52, 45
+  offset: 0, 0
+  index: -1
+bbypp_00000
+  rotate: false
+  xy: 1303, 923
+  size: 53, 150
+  orig: 302, 332
+  offset: 68, 58
+  index: -1
+bbypp_00001
+  rotate: false
+  xy: 162, 309
+  size: 164, 157
+  orig: 302, 332
+  offset: 70, 63
+  index: -1
+bbypp_00002
+  rotate: true
+  xy: 2, 305
+  size: 161, 158
+  orig: 302, 332
+  offset: 72, 68
+  index: -1
+bbypp_00003
+  rotate: true
+  xy: 301, 803
+  size: 158, 200
+  orig: 302, 332
+  offset: 73, 32
+  index: -1
+bbypp_00004
+  rotate: false
+  xy: 596, 154
+  size: 155, 208
+  orig: 302, 332
+  offset: 75, 30
+  index: -1
+bbypp_00005
+  rotate: true
+  xy: 356, 2
+  size: 150, 215
+  orig: 302, 332
+  offset: 77, 30
+  index: -1
+bbypp_00006
+  rotate: true
+  xy: 573, 6
+  size: 146, 220
+  orig: 302, 332
+  offset: 79, 31
+  index: -1
+bbypp_00007
+  rotate: false
+  xy: 1259, 304
+  size: 143, 225
+  orig: 302, 332
+  offset: 80, 32
+  index: -1
+bbypp_00008
+  rotate: true
+  xy: 1081, 25
+  size: 140, 226
+  orig: 302, 332
+  offset: 81, 37
+  index: -1
+bbypp_00009
+  rotate: false
+  xy: 1261, 531
+  size: 141, 227
+  orig: 302, 332
+  offset: 78, 43
+  index: -1
+bbypp_00010
+  rotate: false
+  xy: 795, 29
+  size: 141, 227
+  orig: 302, 332
+  offset: 76, 49
+  index: -1
+bbypp_00011
+  rotate: false
+  xy: 938, 29
+  size: 141, 227
+  orig: 302, 332
+  offset: 74, 55
+  index: -1
+bbypp_00012
+  rotate: false
+  xy: 1081, 167
+  size: 141, 227
+  orig: 302, 332
+  offset: 73, 61
+  index: -1
+bbypp_00013
+  rotate: true
+  xy: 356, 178
+  size: 142, 227
+  orig: 302, 332
+  offset: 71, 67
+  index: -1
+bbypp_00014
+  rotate: false
+  xy: 187, 26
+  size: 167, 276
+  orig: 302, 332
+  offset: 70, 24
+  index: -1
+bbypp_00015
+  rotate: true
+  xy: 974, 396
+  size: 176, 283
+  orig: 302, 332
+  offset: 69, 24
+  index: -1
+bbypp_00016
+  rotate: true
+  xy: 2, 468
+  size: 180, 289
+  orig: 302, 332
+  offset: 69, 24
+  index: -1
+bbypp_00017
+  rotate: true
+  xy: 2, 650
+  size: 183, 294
+  orig: 302, 332
+  offset: 69, 25
+  index: -1
+bbypp_00018
+  rotate: true
+  xy: 2, 835
+  size: 184, 297
+  orig: 302, 332
+  offset: 70, 28
+  index: -1
+bbypp_00019
+  rotate: true
+  xy: 504, 818
+  size: 185, 294
+  orig: 302, 332
+  offset: 70, 37
+  index: -1
+bbypp_00020
+  rotate: true
+  xy: 974, 574
+  size: 184, 285
+  orig: 302, 332
+  offset: 71, 47
+  index: -1
+bbypp_00021
+  rotate: false
+  xy: 2, 26
+  size: 183, 276
+  orig: 302, 332
+  offset: 72, 56
+  index: -1
+bbypp_00022
+  rotate: true
+  xy: 328, 322
+  size: 185, 266
+  orig: 302, 332
+  offset: 70, 66
+  index: -1
+bbypp_00023
+  rotate: true
+  xy: 2, 1021
+  size: 185, 297
+  orig: 302, 332
+  offset: 68, 35
+  index: -1
+bbypp_00024
+  rotate: true
+  xy: 798, 439
+  size: 184, 174
+  orig: 302, 332
+  offset: 67, 35
+  index: -1
+bbypp_00025
+  rotate: false
+  xy: 782, 258
+  size: 183, 179
+  orig: 302, 332
+  offset: 66, 35
+  index: -1
+bbypp_00026
+  rotate: true
+  xy: 596, 364
+  size: 181, 184
+  orig: 302, 332
+  offset: 65, 36
+  index: -1
+bbypp_00027
+  rotate: true
+  xy: 298, 509
+  size: 178, 187
+  orig: 302, 332
+  offset: 65, 38
+  index: -1
+bbypp_00028
+  rotate: false
+  xy: 798, 625
+  size: 174, 188
+  orig: 302, 332
+  offset: 65, 42
+  index: -1
+bbypp_00029
+  rotate: false
+  xy: 800, 815
+  size: 170, 188
+  orig: 302, 332
+  offset: 65, 47
+  index: -1

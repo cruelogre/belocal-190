@@ -1,0 +1,139 @@
+
+win.png
+size: 1967,1037
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Coin/Coin_01
+  rotate: false
+  xy: 1, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Coin/Coin_02
+  rotate: false
+  xy: 153, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Coin/Coin_03
+  rotate: false
+  xy: 305, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Coin/Coin_04
+  rotate: false
+  xy: 457, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Coin/Coin_05
+  rotate: false
+  xy: 609, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Coin/Coin_06
+  rotate: false
+  xy: 761, 1
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Coin/Coin_07
+  rotate: false
+  xy: 1748, 666
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+Coin/Coin_08
+  rotate: false
+  xy: 1744, 514
+  size: 150, 150
+  orig: 150, 150
+  offset: 0, 0
+  index: -1
+a_01
+  rotate: false
+  xy: 1022, 813
+  size: 724, 223
+  orig: 724, 223
+  offset: 0, 0
+  index: -1
+be
+  rotate: false
+  xy: 1459, 34
+  size: 114, 30
+  orig: 114, 30
+  offset: 0, 0
+  index: -1
+fx_circle
+  rotate: false
+  xy: 1459, 66
+  size: 425, 425
+  orig: 425, 425
+  offset: 0, 0
+  index: -1
+fx_dot
+  rotate: false
+  xy: 1748, 818
+  size: 218, 218
+  orig: 218, 218
+  offset: 0, 0
+  index: -1
+fx_shine_light
+  rotate: false
+  xy: 1022, 56
+  size: 435, 435
+  orig: 435, 435
+  offset: 0, 0
+  index: -1
+fx_shineline
+  rotate: false
+  xy: 1886, 167
+  size: 34, 345
+  orig: 34, 345
+  offset: 0, 0
+  index: -1
+fx_star
+  rotate: false
+  xy: 913, 2
+  size: 70, 70
+  orig: 70, 70
+  offset: 0, 0
+  index: -1
+light_a
+  rotate: false
+  xy: 1, 153
+  size: 1019, 883
+  orig: 1019, 883
+  offset: 0, 0
+  index: -1
+round_1
+  rotate: false
+  xy: 1022, 653
+  size: 720, 158
+  orig: 720, 158
+  offset: 0, 0
+  index: -1
+round_1_up
+  rotate: false
+  xy: 1022, 493
+  size: 720, 158
+  orig: 720, 158
+  offset: 0, 0
+  index: -1
+star
+  rotate: false
+  xy: 913, 74
+  size: 78, 77
+  orig: 78, 77
+  offset: 0, 0
+  index: -1

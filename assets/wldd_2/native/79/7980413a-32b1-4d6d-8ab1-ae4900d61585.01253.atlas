@@ -1,0 +1,160 @@
+
+collect.png
+size: 193,144
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+tiao
+  rotate: false
+  xy: 2, 132
+  size: 187, 10
+  orig: 187, 10
+  offset: 0, 0
+  index: -1
+txa/txa_00000
+  rotate: false
+  xy: 2, 119
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00001
+  rotate: false
+  xy: 2, 119
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00002
+  rotate: false
+  xy: 2, 119
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00003
+  rotate: false
+  xy: 2, 106
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00004
+  rotate: false
+  xy: 2, 106
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00005
+  rotate: false
+  xy: 2, 93
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00006
+  rotate: false
+  xy: 2, 93
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00007
+  rotate: false
+  xy: 2, 80
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00008
+  rotate: false
+  xy: 2, 80
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00009
+  rotate: false
+  xy: 2, 67
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00010
+  rotate: false
+  xy: 2, 67
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00011
+  rotate: false
+  xy: 2, 54
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00012
+  rotate: false
+  xy: 2, 54
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00013
+  rotate: false
+  xy: 2, 41
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00014
+  rotate: false
+  xy: 2, 41
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00015
+  rotate: false
+  xy: 2, 28
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00016
+  rotate: false
+  xy: 2, 28
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00017
+  rotate: false
+  xy: 2, 15
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00018
+  rotate: false
+  xy: 2, 15
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00019
+  rotate: false
+  xy: 2, 15
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1
+txa/txa_00020
+  rotate: false
+  xy: 2, 2
+  size: 189, 11
+  orig: 191, 18
+  offset: 1, 5
+  index: -1

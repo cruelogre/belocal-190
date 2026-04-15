@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "Henüz tekrar kaydı yok",
+    "tab_type_lastwin": "En Son Kazançlar",
+    "tab_type_mytop": "En Yüksek Kazançlarım",
+    "detail_title_date": "Tarih",
+    "detail_title_time": "Saat",
+    "detail_title_betid": "Bahis No",
+    "detail_title_betscore": "Bahis Tutarı",
+    "detail_title_winscore": "Kazanç",
+    "detail_btn_watchreplay": "Tekrarı İzle",
+    "detail_btn_create_link": "Link Oluştur",
+    "table_title_time": "Saat",
+    "table_title_winx": "Çarpan",
+    "table_title_win": "Kazanç",
+    "quit_tip1": "Oyundan başarıyla çıktınız",
+    "quit_tip2": "Oyuna dönmek için aşağıdaki butona basın.",
+    "quit_btn_return": "Oyuna Dön",
+    "quit_btn_lobby": "Lobiye Dön"
+}

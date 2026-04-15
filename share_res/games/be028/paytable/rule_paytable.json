@@ -1,0 +1,204 @@
+{
+    "symbol": {
+        "title": "Symbol Payout Values",
+        "desc": [
+            "·Some symbols in reels 2, 3, 4 and/or 5 may occupy 2 to 4 symbols' spaces and each of these symbols will represent as a single symbol during payout calculations。",
+            "·Wild symbol substitutes for all symbols except Scatter symbol, wild symbol appears on reels 2, 3, 4 and 5 only。"
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 2
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 3
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 50
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 20
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 100
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 10
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 35
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 150
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 15
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 50
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 300
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "1.png",
+                "pays": [
+                   
+                ],
+                "desc": "Wild Symbol"
+            }    
+        ]
+    },
+    "feature": [
+        {
+            "title": "Wilds-on-the-Way",
+            "icon": "tu_3.png",
+			"desc": [
+                "·During any spins, some symbols (excluding wild symbol and scatter symbol) in reels 2, 3, 4 and/or 5 that occupy 2 to 4 symbols' spaces may have a silver frame around itself。"
+               
+            ]
+        },
+		{
+			"icon": "tu_3.png",	
+			"desc": [
+                "·At every new round after the new symbols have cascaded down, any silver-framed symbol(s) that is involved in a win in the previous round will be transformed into a randomly selected symbol (other than wild symbol and scatter symbol) with a gold frame around itself。",
+				"·At every new round after the new symbols have cascaded down, any gold-framed symbol(s) that is involved in a win in the previous round will be transformed into Wild symbol。"
+				
+               
+            ]
+		},   
+        {
+            "title": "Money Piggy Symbol Multiplier",
+            "icon": "tu_3.png",
+            "desc": [
+                "·During any main game spin, whenever 1 or more money piggy symbols appear on the reels, the win multiplier will be increased by 2 for each money piggy symbol before wins are paid。"
+            ]
+        },
+        {
+            "title": "Free Spins Feature",
+            "icon": "tu_3.png",
+            "desc": [
+                "·4 Scatter symbols appearing anywhere will trigger the Free Spins Feature with 10 free spins. Each additional Scatter symbol will trigger 2 more free spins。"
+            ]
+        },
+		{
+			"icon": "tu_3.png",
+			"desc": [
+                "·At the start of the free spins feature, the win multiplier is x2。",
+				"·During any free spin, whenever 1 or more money piggy symbols appear on the reels, the win multiplier will be increased by 2 for each money piggy symbol before wins are paid。",
+				"·Free spins can be retriggered。"
+               
+            ]
+		}, 
+        {
+            "title": "2,025-32,400 Ways",
+            "desc": [
+                "·Bet ways win if the winning symbols are in succession from the leftmost reel to the right。",
+				"·Total number of winning bet ways for each symbol are calculated by multiplying the number of adjacent winning symbols on each symbols from the leftmost reel to the right。",
+                "·The winning symbol payout is multiplied by the number of winning bet ways。",
+				"·After the payout of every round is made, all winning symbols will explode allowing the symbols above them to cascade down for a new round。",
+				"·Additional winning combination will be tallied in every round until no more winning combination can be tallied。"
+            ]
+        }
+    
+    ]
+}

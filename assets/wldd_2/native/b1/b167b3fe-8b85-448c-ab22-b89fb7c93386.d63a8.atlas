@@ -1,0 +1,13 @@
+
+loding.png
+size: 580,47
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+loading1_bg
+  rotate: false
+  xy: 0, 0
+  size: 580, 47
+  orig: 580, 47
+  offset: 0, 0
+  index: -1

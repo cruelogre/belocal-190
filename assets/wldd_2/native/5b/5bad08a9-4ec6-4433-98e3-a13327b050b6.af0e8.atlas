@@ -1,0 +1,97 @@
+
+icon_zuanshi.png
+size: 1961,119
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zuanshi_00000
+  rotate: false
+  xy: 456, 1
+  size: 149, 118
+  orig: 149, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00001
+  rotate: false
+  xy: 0, 1
+  size: 150, 118
+  orig: 150, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00002
+  rotate: false
+  xy: 152, 1
+  size: 150, 118
+  orig: 150, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00003
+  rotate: false
+  xy: 1513, 1
+  size: 148, 118
+  orig: 148, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00004
+  rotate: false
+  xy: 1663, 1
+  size: 148, 118
+  orig: 148, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00005
+  rotate: false
+  xy: 607, 1
+  size: 149, 118
+  orig: 149, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00006
+  rotate: false
+  xy: 758, 0
+  size: 149, 119
+  orig: 149, 119
+  offset: 0, 0
+  index: -1
+zuanshi_00007
+  rotate: false
+  xy: 1211, 1
+  size: 149, 118
+  orig: 149, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00008
+  rotate: false
+  xy: 909, 0
+  size: 149, 119
+  orig: 149, 119
+  offset: 0, 0
+  index: -1
+zuanshi_00009
+  rotate: false
+  xy: 304, 1
+  size: 150, 118
+  orig: 150, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00010
+  rotate: false
+  xy: 1362, 1
+  size: 149, 118
+  orig: 149, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00011
+  rotate: false
+  xy: 1813, 1
+  size: 148, 118
+  orig: 148, 118
+  offset: 0, 0
+  index: -1
+zuanshi_00012
+  rotate: false
+  xy: 1060, 0
+  size: 149, 119
+  orig: 149, 119
+  offset: 0, 0
+  index: -1

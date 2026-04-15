@@ -1,0 +1,173 @@
+{
+    "symbol": {
+        "title": "Sembol Kazanç Tutarları",
+        "desc": [
+            "·Wild sembolü, Şanslı Caishen sembolü ve Başarı Caishen sembolü hariç tüm sembollerin yerine geçer。",
+            "·Wild sembolü yalnızca Şans Tanrıları Özelliğinde görünür。"
+        ],
+        "items": [
+            {
+                "id": "1",
+                "icon": "7.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 4
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "2",
+                "icon": "6.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 4
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 8
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 15
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "3",
+                "icon": "5.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 20
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "4",
+                "icon": "4.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 5
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 10
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 20
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "5",
+                "icon": "3.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "2.png",
+                "pays": [
+                    {
+                        "from": 3,
+                        "to": 3,
+                        "value": 8
+                    },
+                    {
+                        "from": 4,
+                        "to": 4,
+                        "value": 15
+                    },
+                    {
+                        "from": 5,
+                        "to": 5,
+                        "value": 30
+                    }
+                ],
+                "desc": ""
+            },
+            {
+                "id": "6",
+                "icon": "1.png",
+                "pays": [
+                   
+                ],
+                "desc": "Wild Sembolü"
+            }    
+        ]
+    },
+    "feature": [
+        {
+            "title": "Şans Tanrıları Özelliği",
+            "icon": "<img src=\"tu_1.png\"/>  <img src=\"tu_2.png\"/>  ",
+            "desc": [
+                "·2, 3 ve/veya 4. makaralarda herhangi bir yerde bir veya daha fazla Şanslı Caishen sembolü ve/veya Başarı Caishen sembolü görünmesi, Şans Tanrıları Özelliğini tetikler。",
+                "·Şans Tanrıları Özelliği sırasında, Şanslı Caishen sembolünün göründüğü makaralardaki tüm semboller (Şanslı Caishen sembolü dahil) Wild sembollerine dönüşürken, Başarı Caishen sembolünün göründüğü satırdaki 2, 3 ve 4. makaralardaki tüm semboller (Başarı Caishen sembolü dahil) Wild sembollerine dönüşür。",
+                "·Tüm kazançlar ödendikten sonra, ilgili makaralarda görünen tüm Wild sembolleri kendi konumlarında kalır ve oyun bir kez yeniden döner。",
+                "·Oyun yeniden döndürme sırasında, 2, 3 ve/veya 4. makaralarda bir veya daha fazla Şanslı Caishen sembolü ve/veya Başarı Caishen sembolü görünmesi, Şans Tanrıları Özelliğini yeniden tetikler。"
+               
+            ]
+        },
+        {
+            "title": "Kazanan Bahis Satırları",
+            "icon": "tu_3.png",
+            "desc": [
+                "·Bahis satırı başına sadece en yüksek kazanç ödenir。",
+                "·Kazanan semboller en soldaki makaradan sağa ve en sağdaki makaradan sola doğru ardışık olarak gelirse bahis çizgileri kazanır。"
+            ]
+        }
+        
+    ]
+}

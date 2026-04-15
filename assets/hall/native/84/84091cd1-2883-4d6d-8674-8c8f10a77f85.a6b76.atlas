@@ -1,0 +1,55 @@
+
+task.png
+size: 68,77
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+c_box_1
+  rotate: true
+  xy: 55, 47
+  size: 28, 5
+  orig: 28, 5
+  offset: 0, 0
+  index: -1
+c_box_2
+  rotate: true
+  xy: 55, 24
+  size: 21, 5
+  orig: 21, 5
+  offset: 0, 0
+  index: -1
+c_box_33
+  rotate: false
+  xy: 2, 23
+  size: 51, 52
+  orig: 51, 52
+  offset: 0, 0
+  index: -1
+c_zi_down_1
+  rotate: false
+  xy: 21, 2
+  size: 15, 19
+  orig: 15, 19
+  offset: 0, 0
+  index: -1
+c_zi_down_2
+  rotate: false
+  xy: 2, 2
+  size: 17, 19
+  orig: 17, 19
+  offset: 0, 0
+  index: -1
+c_zi_down_3
+  rotate: false
+  xy: 38, 2
+  size: 13, 19
+  orig: 13, 19
+  offset: 0, 0
+  index: -1
+c_zi_down_4
+  rotate: false
+  xy: 53, 2
+  size: 13, 19
+  orig: 15, 19
+  offset: 1, 0
+  index: -1

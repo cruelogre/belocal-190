@@ -1,0 +1,90 @@
+
+h5_icong.png
+size: 456,456
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+byicontx_00000
+  rotate: false
+  xy: 344, 114
+  size: 110, 111
+  orig: 161, 132
+  offset: 21, 0
+  index: -1
+byicontx_00001
+  rotate: false
+  xy: 2, 226
+  size: 110, 115
+  orig: 161, 132
+  offset: 21, 0
+  index: -1
+byicontx_00002
+  rotate: false
+  xy: 233, 342
+  size: 112, 112
+  orig: 161, 132
+  offset: 19, 0
+  index: -1
+byicontx_00003
+  rotate: true
+  xy: 115, 2
+  size: 112, 111
+  orig: 161, 132
+  offset: 19, 0
+  index: -1
+byicontx_00004
+  rotate: false
+  xy: 230, 116
+  size: 112, 111
+  orig: 161, 132
+  offset: 19, 0
+  index: -1
+byicontx_00005
+  rotate: false
+  xy: 118, 342
+  size: 113, 112
+  orig: 161, 132
+  offset: 18, 0
+  index: -1
+byicontx_00006
+  rotate: true
+  xy: 2, 111
+  size: 113, 111
+  orig: 161, 132
+  offset: 18, 0
+  index: -1
+byicontx_00007
+  rotate: false
+  xy: 114, 229
+  size: 113, 111
+  orig: 161, 132
+  offset: 18, 0
+  index: -1
+byicontx_00008
+  rotate: false
+  xy: 229, 229
+  size: 113, 111
+  orig: 161, 132
+  offset: 18, 0
+  index: -1
+byicontx_00009
+  rotate: false
+  xy: 115, 116
+  size: 113, 111
+  orig: 161, 132
+  offset: 18, 0
+  index: -1
+byicontx_00010
+  rotate: true
+  xy: 344, 227
+  size: 113, 110
+  orig: 161, 132
+  offset: 18, 0
+  index: -1
+byicontx_00011
+  rotate: false
+  xy: 2, 343
+  size: 114, 111
+  orig: 161, 132
+  offset: 17, 0
+  index: -1

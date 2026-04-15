@@ -1,0 +1,19 @@
+{
+    "noDataReplayText": "ไม่มีข้อมูล",
+    "tab_type_lastwin": "ชนะล่าสุด",
+    "tab_type_mytop": "ชนะสูงสุดของฉัน",
+    "detail_title_date": "วันที่",
+    "detail_title_time": "เวลา",
+    "detail_title_betid": "รหัสเดิมพัน",
+    "detail_title_betscore": "เดิมพัน",
+    "detail_title_winscore": "ชนะ",
+    "detail_btn_watchreplay": "ชมการเล่นซ้ำ",
+    "detail_btn_create_link": "สร้างลิงก์",
+    "table_title_time": "เวลา",
+    "table_title_winx": "เท่า",
+    "table_title_win": "ชนะ",
+    "quit_tip1": "คุณออกจากเกมเรียบร้อยแล้ว",
+    "quit_tip2": "กดปุ่มด้านล่างเพื่อกลับเข้าสู่เกม",
+    "quit_btn_return": "กลับสู่เกม",
+    "quit_btn_lobby": "กลับไปล็อบบี้"
+}

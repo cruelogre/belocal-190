@@ -1,0 +1,230 @@
+
+fish_room_type1.png
+size: 1365,491
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Fin_L
+  rotate: false
+  xy: 798, 50
+  size: 186, 129
+  orig: 186, 129
+  offset: 0, 0
+  index: -1
+Fin_L_shadow
+  rotate: true
+  xy: 823, 5
+  size: 43, 74
+  orig: 44, 75
+  offset: 0, 0
+  index: -1
+Fin_R
+  rotate: false
+  xy: 1107, 203
+  size: 78, 102
+  orig: 78, 102
+  offset: 0, 0
+  index: -1
+Fish_whale
+  rotate: false
+  xy: 518, 312
+  size: 356, 177
+  orig: 356, 177
+  offset: 0, 0
+  index: -1
+Ground
+  rotate: false
+  xy: 2, 2
+  size: 514, 487
+  orig: 518, 489
+  offset: 1, 2
+  index: -1
+Novice
+  rotate: false
+  xy: 518, 14
+  size: 187, 55
+  orig: 192, 60
+  offset: 2, 3
+  index: -1
+Spirit_01
+  rotate: true
+  xy: 1125, 2
+  size: 48, 81
+  orig: 48, 81
+  offset: 0, 0
+  index: -1
+Spirit_02
+  rotate: false
+  xy: 1187, 184
+  size: 175, 66
+  orig: 175, 66
+  offset: 0, 0
+  index: -1
+Text
+  rotate: false
+  xy: 1125, 114
+  size: 209, 68
+  orig: 209, 68
+  offset: 0, 0
+  index: -1
+Text_BG
+  rotate: false
+  xy: 876, 350
+  size: 391, 139
+  orig: 403, 143
+  offset: 7, 4
+  index: -1
+Water_01_1
+  rotate: true
+  xy: 1187, 252
+  size: 70, 176
+  orig: 70, 176
+  offset: 0, 0
+  index: -1
+Water_01_2
+  rotate: true
+  xy: 1269, 324
+  size: 165, 93
+  orig: 165, 95
+  offset: 0, 0
+  index: -1
+Water_01_3
+  rotate: true
+  xy: 1215, 59
+  size: 53, 80
+  orig: 54, 80
+  offset: 1, 0
+  index: -1
+Water_02_1
+  rotate: false
+  xy: 986, 28
+  size: 137, 151
+  orig: 137, 151
+  offset: 0, 0
+  index: -1
+Water_02_2
+  rotate: false
+  xy: 518, 71
+  size: 278, 141
+  orig: 278, 141
+  offset: 0, 0
+  index: -1
+Water_02_3
+  rotate: false
+  xy: 853, 181
+  size: 252, 124
+  orig: 252, 124
+  offset: 0, 0
+  index: -1
+bb_01
+  rotate: true
+  xy: 707, 2
+  size: 67, 66
+  orig: 69, 68
+  offset: 0, 1
+  index: -1
+bb_02
+  rotate: true
+  xy: 1336, 153
+  size: 29, 27
+  orig: 30, 29
+  offset: 0, 1
+  index: -1
+bb_03
+  rotate: true
+  xy: 1336, 122
+  size: 29, 27
+  orig: 30, 29
+  offset: 0, 1
+  index: -1
+bb_04
+  rotate: false
+  xy: 775, 2
+  size: 46, 46
+  orig: 49, 47
+  offset: 1, 1
+  index: -1
+eye_flash
+  rotate: true
+  xy: 1297, 65
+  size: 47, 33
+  orig: 47, 33
+  offset: 0, 0
+  index: -1
+fish_shadow
+  rotate: false
+  xy: 518, 214
+  size: 333, 96
+  orig: 360, 105
+  offset: 3, 6
+  index: -1
+flash_01
+  rotate: false
+  xy: 899, 8
+  size: 34, 40
+  orig: 36, 42
+  offset: 0, 0
+  index: -1
+flash_02
+  rotate: false
+  xy: 935, 8
+  size: 33, 40
+  orig: 36, 43
+  offset: 1, 1
+  index: -1
+flash_03
+  rotate: false
+  xy: 876, 307
+  size: 293, 41
+  orig: 302, 45
+  offset: 5, 2
+  index: -1
+pt_01
+  rotate: true
+  xy: 1125, 52
+  size: 60, 88
+  orig: 60, 88
+  offset: 0, 0
+  index: -1
+sh_01
+  rotate: true
+  xy: 518, 2
+  size: 10, 12
+  orig: 12, 14
+  offset: 1, 1
+  index: -1
+sh_02
+  rotate: false
+  xy: 1171, 333
+  size: 12, 15
+  orig: 17, 17
+  offset: 2, 1
+  index: -1
+sh_03
+  rotate: true
+  xy: 775, 53
+  size: 16, 21
+  orig: 19, 24
+  offset: 1, 1
+  index: -1
+sh_04
+  rotate: false
+  xy: 798, 181
+  size: 29, 31
+  orig: 34, 38
+  offset: 1, 3
+  index: -1
+sh_05
+  rotate: false
+  xy: 1243, 27
+  size: 29, 30
+  orig: 35, 37
+  offset: 3, 4
+  index: -1
+sh_06
+  rotate: false
+  xy: 1208, 12
+  size: 33, 38
+  orig: 40, 45
+  offset: 3, 3
+  index: -1

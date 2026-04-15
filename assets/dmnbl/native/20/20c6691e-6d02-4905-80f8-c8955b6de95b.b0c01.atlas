@@ -1,0 +1,307 @@
+
+icon_win.png
+size: 2023,1532
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+6/Aztec_scatter_zha_00000
+  rotate: true
+  xy: 1012, 1072
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00001
+  rotate: true
+  xy: 1330, 1072
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00002
+  rotate: true
+  xy: 1648, 1072
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00003
+  rotate: true
+  xy: 2, 870
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00004
+  rotate: true
+  xy: 320, 870
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00005
+  rotate: true
+  xy: 638, 870
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00007
+  rotate: true
+  xy: 956, 814
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00008
+  rotate: true
+  xy: 1274, 814
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00009
+  rotate: true
+  xy: 1592, 814
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00010
+  rotate: true
+  xy: 2, 612
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00011
+  rotate: true
+  xy: 320, 612
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00012
+  rotate: true
+  xy: 638, 612
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00013
+  rotate: true
+  xy: 956, 556
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00014
+  rotate: true
+  xy: 1274, 556
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00015
+  rotate: true
+  xy: 1592, 556
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00016
+  rotate: true
+  xy: 2, 354
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+6/Aztec_scatter_zha_00017
+  rotate: true
+  xy: 320, 354
+  size: 256, 316
+  orig: 256, 316
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_00
+  rotate: false
+  xy: 2, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_02
+  rotate: false
+  xy: 204, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_04
+  rotate: false
+  xy: 406, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_06
+  rotate: false
+  xy: 608, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_08
+  rotate: false
+  xy: 810, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_10
+  rotate: false
+  xy: 1012, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_12
+  rotate: false
+  xy: 1214, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_14
+  rotate: false
+  xy: 1416, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_16
+  rotate: false
+  xy: 1618, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_18
+  rotate: false
+  xy: 1820, 1330
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_20
+  rotate: false
+  xy: 2, 1128
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_22
+  rotate: false
+  xy: 204, 1128
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_24
+  rotate: false
+  xy: 406, 1128
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_26
+  rotate: false
+  xy: 608, 1128
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+sb_vfx_f_screen/sb_vfx_f_screen_28
+  rotate: false
+  xy: 810, 1128
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_00
+  rotate: false
+  xy: 638, 335
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_01
+  rotate: false
+  xy: 915, 279
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_02
+  rotate: false
+  xy: 1192, 279
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_03
+  rotate: false
+  xy: 1469, 279
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_04
+  rotate: false
+  xy: 1746, 279
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_05
+  rotate: false
+  xy: 2, 77
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_06
+  rotate: false
+  xy: 279, 77
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_07
+  rotate: false
+  xy: 556, 58
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_08
+  rotate: false
+  xy: 833, 2
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_09
+  rotate: false
+  xy: 1110, 2
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1
+txa/wh_vfx_h_screen_10
+  rotate: false
+  xy: 1387, 2
+  size: 275, 275
+  orig: 275, 275
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,138 @@
+[
+    {
+        "icon": "spin.png",
+        "title": "Spin",
+        "items": [
+            "·Tap to start spin at the current Base Bet, Bet Size and Bet Level.",
+            "·Tap the button or the game area during a spin to stop the reels.",
+            "·Press the <Space> key to start spin at the current Base Bet, Bet Size and Bet Level. (applicable to PC version only)",
+            "·Press and Hold <Space> key will continue game spins until it is released. (applicable to PC version only)"
+        ]
+    },
+    {
+        "icon": "stop.png",
+        "title": "Stop",
+        "items": [
+            "·Tap to stop Auto Spin. The number on the button indicates the remaining number of spins for Auto Spin."
+        ]
+    },
+    {
+        "icon": "shaft_operation.png",
+        "title": "Shaft Operation",
+        "items": [
+            "·Click on any reel to trigger single-axis rotation.",
+            "·Long press any symbol on the reel to view the payout information of the symbol."
+        ]
+    },
+    {
+        "icon": "paytable_shortcuts.png",
+        "title": "Paytable Shortcuts",
+        "items": [
+            "·Click the drop-down to pop up the paytable shortcut window."
+        ]
+    },
+    {
+        "icon": "minus.png",
+        "title": "Minus",
+        "items": [
+            "·Tap to reduce the Bet Amount."
+        ]
+    },
+    {
+        "icon": "plus.png",
+        "title": "Plus",
+        "items": [
+            "·Tap to increase the Bet Amount."
+        ]
+    },
+    {
+        "icon": "spin_options.png",
+        "title": "Spin Options",
+        "items": [
+            "·Spin Speed can be set as Normal or Turbo (duration of reels spin in main game reduced).",
+            "·Auto Spin automatically plays the game for selected number of spins.",
+            "·Auto Spin: Tap to select number of Auto Spins."
+        ]
+    },
+    {
+        "icon": "bet_options.png",
+        "title": "Bet Options",
+        "items": [
+            "·Bet Size: Scroll to select the Bet Size.",
+            "·Bet Level: Scroll to select the Bet Level.",
+            "·Bet Amount: Scroll to select the Bet Amount.",
+            "·Max Bet: Tap to set Bet Size and Bet Level to maximum value."
+        ]
+    },
+    {
+        "icon": "buy_bonus.png",
+        "title": "Buy Bonus",
+        "items": [
+            "·Tap on BUY BONUS button to open the BUY BONUS menu.",
+            "·The BUY BONUS ROUND can be instantly triggered from the base game by buying it for 100x current total bet.",
+            "·When the ante bet feature is enabled, the BUY FREE SPINS feature is disabled."
+        ],
+        "items2": [
+            "·Tap on BUY BONUS button to open the BUY BONUS menu.",
+            "·The BUY BONUS ROUND can be instantly triggered from the base game by buying it for 100x current total bet."
+        ]
+    },
+    {
+        "icon": "balance.png",
+        "title": "Balance",
+        "items": [
+            "·Tap to display the balance of available wallets."
+        ]
+    },
+    {
+        "icon": "bet_amount.png",
+        "title": "Bet Amount",
+        "items": [
+            "·Tap to display the Bet Options."
+        ]
+    },
+    {
+        "icon": "win_amount.png",
+        "title": "Win Amount",
+        "items": [
+            "·Tap to display the Game History."
+        ]
+    },
+    {
+        "icon": "menu.png",
+        "title": "More Settings",
+        "items": [
+            "·Tap to access additional settings."
+        ]
+    },
+    {
+        "icon": "history.png",
+        "title": "History",
+        "items": [
+            "·Shows details of the previous games played.",
+            "·Scroll down to the end to load more records.",
+            "·Tap <img src=\"share_res/paytable/history_2.png\"/> to select the dates of games to be shown in History."
+        ]
+    },
+    {
+        "icon": "rules.png",
+        "title": "Rules",
+        "items": [
+            "·Shows the paytable,button functions and feature gameplay."
+        ]
+    },
+    {
+        "icon": "sound.png",
+        "title": "Sound",
+        "items": [
+            "·Tap to ture sound ON or OFF."
+        ]
+    },
+    {
+        "icon": "return.png",
+        "title": "Return",
+        "items": [
+            "·Click to leave the game."
+        ]
+    }
+]

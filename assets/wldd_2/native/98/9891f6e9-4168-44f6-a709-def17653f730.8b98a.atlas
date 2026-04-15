@@ -1,0 +1,97 @@
+
+icon_bong.png
+size: 1412,483
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+txp_00000
+  rotate: true
+  xy: 1136, 38
+  size: 219, 200
+  orig: 301, 319
+  offset: 46, 84
+  index: -1
+txp_00001
+  rotate: true
+  xy: 397, 245
+  size: 238, 225
+  orig: 301, 319
+  offset: 28, 71
+  index: -1
+txp_00002
+  rotate: true
+  xy: 160, 245
+  size: 238, 235
+  orig: 301, 319
+  offset: 30, 69
+  index: -1
+txp_00003
+  rotate: false
+  xy: 449, 6
+  size: 237, 237
+  orig: 301, 319
+  offset: 31, 70
+  index: -1
+txp_00004
+  rotate: true
+  xy: 688, 20
+  size: 228, 225
+  orig: 301, 319
+  offset: 37, 70
+  index: -1
+txp_00005
+  rotate: false
+  xy: 1062, 259
+  size: 224, 224
+  orig: 301, 319
+  offset: 42, 60
+  index: -1
+txp_00006
+  rotate: false
+  xy: 624, 250
+  size: 216, 233
+  orig: 301, 319
+  offset: 42, 54
+  index: -1
+txp_00007
+  rotate: true
+  xy: 915, 30
+  size: 225, 219
+  orig: 301, 319
+  offset: 34, 54
+  index: -1
+txp_00008
+  rotate: false
+  xy: 842, 257
+  size: 218, 226
+  orig: 301, 319
+  offset: 32, 42
+  index: -1
+txp_00009
+  rotate: false
+  xy: 0, 0
+  size: 219, 240
+  orig: 301, 319
+  offset: 31, 28
+  index: -1
+txp_00010
+  rotate: false
+  xy: 221, 5
+  size: 226, 238
+  orig: 301, 319
+  offset: 20, 28
+  index: -1
+txp_00011
+  rotate: false
+  xy: 0, 242
+  size: 158, 241
+  orig: 301, 319
+  offset: 26, 23
+  index: -1
+txp_00012
+  rotate: false
+  xy: 1288, 355
+  size: 124, 128
+  orig: 301, 319
+  offset: 18, 88
+  index: -1

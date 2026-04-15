@@ -1,0 +1,10 @@
+{
+    "logo_pos": 80,
+    "logo_scale": 1.25,
+    "info_pos": 170,
+    "info_scale": 1.35,
+    "bg_color": "#CA2A30",
+    "bar_fill": "#9DFFBC",
+    "bar_ground1": "#599F43",
+    "load_type": "bottom"
+}

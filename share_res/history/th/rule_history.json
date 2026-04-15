@@ -1,0 +1,59 @@
+{
+    "datapicker": {
+        "title": "เลือกช่วงวันที่",
+        "today": "วันนี้",
+        "lastDays": "7 วันที่ผ่านมา",
+        "custom": "กำหนดเอง",
+        "startLabel": "เริ่มต้น",
+        "endLabel": "สิ้นสุด",
+        "confirmText": "ยืนยัน"
+    },
+    "title": "ประวัติการเล่นเกม",
+    "tableTitle": [
+        "เวลา",
+        "ธุรกรรม",
+        "เดิมพัน",
+        "ชนะ"
+    ],
+    "totalTitle": "รวม",
+    "noDataText": "ไม่มีประวัติการเล่นเกม",
+    "copy_success": "คัดลอกสำเร็จ!",
+    "detail_title_compare": "แดงและดำ",
+    "detail_title_free": "ฟรีสปิน",
+    "detail_title_normal": "สปินปกติ",
+    "detailTableHead": [
+        "ธุรกรรม",
+        "เดิมพัน",
+        "ชนะ",
+        "ยอดคงเหลือ"
+    ],
+    "roundText": "รอบ",
+    "betSizeTitle": "ขนาดเดิมพัน",
+    "betLevelTitle": "ระดับเดิมพัน",
+    "symbolValueTitle": "มูลค่าสัญลักษณ์",
+    "payoutTitle": "การจ่ายเงิน",
+    "win_noDataText": "ไม่มีชุดการชนะ",
+    "winMulText": "ตัวคูณชนะ",
+    "mulWinText": "ชนะทั้งหมด",
+    "scatterMulText": "ตัวคูณสแคทเทอร์",
+    "ofAKindText": "ชนิด",
+    "waysText": "วิธี",
+    "gamemodeText": {
+        "5": "ซื้อโบนัสเกม",
+        "40": "รางวัลสะสมไวลด์",
+        "41": "รางวัลสะสมสแคทเทอร์"
+    },
+    "freeSpinText": "ฟรีสปิน",
+    "lineText": "เส้น",
+    "bonusDetailTitle": {
+        "200": "โบนัสซองแดง"
+    },
+    "detail_title_transaction": "ธุรกรรม",
+    "detail_title_date": "วันที่",
+    "detail_title_time": "เวลา",
+    "detail_title_winscore": "ชนะ",
+    "detail_bibeiWinText": "ชนะ",
+    "detail_bibeiLoseText": "แพ้",
+    "detail_bibeiRedtext": "แดง",
+    "detail_bibeiBlacktext": "ดำ"
+}

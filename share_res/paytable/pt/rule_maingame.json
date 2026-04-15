@@ -1,0 +1,138 @@
+[
+    {
+        "icon": "spin.png",
+        "title": "Botão de Girar",
+        "items": [
+            "·Toque para comecar a rodar com as definições atuais de Aposta de base,da aposta e Nível de aposta.",
+            "·Toque no botao ou na area de jogo durante uma rodada para parar os cilindros.",
+            "·Prima a tecla <Barra de espaco> para comecar a rodar com as definicoes atuais de Aposta base, Valor da aposta e Nivel de aposta. (apenas aplicável à versão de PC)",
+            "·Mantenha premida a tecla <Barra de espaço> para continuar a rodar ate soltar a tecla. (apenas aplicável à versão de PC)"
+        ]
+    },
+    {
+        "icon": "stop.png",
+        "title": "Parar",
+        "items": [
+            "·Toque para parar a Rodada automatica. O número no botão indica o número restantede rodadas da Rodada automática."
+        ]
+    },
+    {
+        "icon": "shaft_operation.png",
+        "title": "Operação do eixo rotativo",
+        "items": [
+            "·Clique em qualquer eixo de rotação para acionar a rotacao de eixo único.",
+            "·Pressione e segure qualquer simbolo nas bobinas para visualizar as informações de pagamento desse símbolo."
+        ]
+    },
+    {
+        "icon": "paytable_shortcuts.png",
+        "title": "Atalho da Tabela de Pagamento",
+        "items": [
+            "·Clique no menu suspenso para abrir a janela de atalho de pagamento."
+        ]
+    },
+    {
+        "icon": "minus.png",
+        "title": "Menos",
+        "items": [
+            "·Toque para reduzir o Montante de Aposta."
+        ]
+    },
+    {
+        "icon": "plus.png",
+        "title": "Mais",
+        "items": [
+            "·Toque para aumentar as Opçoes de Aposta."
+        ]
+    },
+    {
+        "icon": "spin_options.png",
+        "title": "Opções de rodada",
+        "items": [
+            "·Toque para ativar ou desativar a Rodada Turbo, que reduzira a duracao das rodadasdo cilindro no jogo principal.",
+            "·A Rodada automatica joga automaticamente durante o numero derodadas selecionado.",
+            "·Toque nos valores para selecionar onumero de Rodadas Automaticas."
+        ]
+    },
+    {
+        "icon": "bet_options.png",
+        "title": "Opções de aposta",
+        "items": [
+            "·Aposta: Deslize para selecionar a Aposta.",
+            "·Nível de aposta: Deslize para selecionar o Nível de aposta.",
+            "·Valor de aposta: Deslize para selecionar o Valor de aposta.",
+            "·Aposta maxima: Toque para definir a Aposta e o Nivel de aposta para os valores maximos."
+        ]
+    },
+    {
+        "icon": "buy_bonus.png",
+        "title": "Compra de Bônus",
+        "items": [
+            "·Toque no botao \"Compra de Bonus\" para abrir o menu \"Compra de Bonus\"",
+            "·A rodada \"Compra de Bonus\" pode ser acionada instantaneamente a partir do jogo base, comprando-a total atual",
+            "·Quando a funçao \"Aposta Extra\" está ativada, a funçao \"Compra Rodadas Gratis\" é desativada."
+        ],
+        "items2": [
+            "·Toque no botao \"Compra de Bonus\" para abrir o menu \"Compra de Bonus\"",
+            "·A rodada \"Compra de Bonus\" pode ser acionada instantaneamente a partir do jogo base, comprando-a total atual"
+        ]
+    },
+    {
+        "icon": "balance.png",
+        "title": "Saldo",
+        "items": [
+            "·Toque para apresentar o saldo das carteiras disponíveis."
+        ]
+    },
+    {
+        "icon": "bet_amount.png",
+        "title": "Valor de aposta",
+        "items": [
+            "·Toque para apresentar as Opções de Aposta."
+        ]
+    },
+    {
+        "icon": "win_amount.png",
+        "title": "Ganhar",
+        "items": [
+            "·Toque para apresentar o Historico do Jogo."
+        ]
+    },
+    {
+        "icon": "menu.png",
+        "title": "Regras",
+        "items": [
+            "·Mostra as regras do jogo e as funçoes dos botões."
+        ]
+    },
+    {
+        "icon": "history.png",
+        "title": "Histórico do jogo",
+        "items": [
+            "·Mostra os detalhes dos jogos anteriores.",
+            "·Desliza ate ao fim da pagina para carregar mais registos.",
+            "·Toque em<img src=\"share_res/paytable/history_2.png\"/>para selecionar as datas dosjogos a apresentar no Historico."
+        ]
+    },
+    {
+        "icon": "rules.png",
+        "title": "Regras do Jogo",
+        "items": [
+            "·Mostra a tabela de pagamentos, funções dos botões e jogabilidade especial."
+        ]
+    },
+    {
+        "icon": "sound.png",
+        "title": "Som",
+        "items": [
+            "·Toque para ATIVAR ou DESATIVAR o som."
+        ]
+    },
+    {
+        "icon": "return.png",
+        "title": "Sair",
+        "items": [
+            "·Clique para sair do jogo."
+        ]
+    }
+]
